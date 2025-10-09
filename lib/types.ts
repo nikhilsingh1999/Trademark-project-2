@@ -11,12 +11,87 @@ export interface ServiceDetailFAQ {
 }
 
 export type GenericServiceDetail = {
+  overview1?: {
+    introduction?: string[];
+    whatIs?: string[];
+  };
+  overview11?: {
+    title: string;
+    content: string;
+}
+whatIs?: {
+    title: string;
+    content: string;
+}
+importance11?: {
+    title: string;
+    points: {
+        heading: string;
+        text: string;
+    }[];
+}
+
+  eligibility?: string[];
+  requiredDocuments1?: {
+    initialDetails?: string[];
+    documentTypes?: {
+      type: string;
+      documents: string[];
+    }[];
+  };
+  requirements11?: {
+    title: string;
+    sections: {
+        heading: string;
+        text: string;
+    }[];
+}
+features?: {
+    title: string;
+    content: string;
+}
+operation?: {
+    title: string;
+    sections: {
+        heading: string;
+        text: string;
+    }[];
+}
+  benefits1?: string[];
+  process1?: string[];
+  fees1?: string[];
+  faqs1?: {
+    question: string;
+    answer?: string;
+  }[];
+
+
+
+
   gstComponents?: {
     title: string;
     description: string;
     icon: string;
 }[]
-
+benefits?: {
+    title: string;
+    points: string[];
+}
+eligibility11?: {
+    title: string;
+    sections: {
+        heading: string;
+        text: string;
+    }[];
+}
+financialRegulations?: {
+    title: string;
+    sections: {
+        heading: string;
+        text: string;
+    }[];
+}
+   
   turnoverLimits?: {
     serviceProviders: {
         normalStates: string;
@@ -55,7 +130,13 @@ penaltyInfo?: {
         amount: string;
     }[];
 }
-  
+legalFramework?: {
+    title: string;
+    sections: {
+        heading: string;
+        text: string;
+    }[];
+}
 
   objectionGrounds?: any
   objectionVsOpposition?: any
@@ -67,10 +148,10 @@ penaltyInfo?: {
   introductoryText?: string
   whatIsTrademark?: string // Specific to Trademark, will be optional for others
   trademarkAct1999?: string // Specific to Trademark, will be optional for others
-  overview?: string
+  overview?: string | undefined;
   keyFeatures?: { title: string; description: string }[]
   process?: 
-    { step:number ; title: string; description: string }[]
+    { step?:number ; title: string; description: string }[]
   pricing?: {
     basePrice?: string
     governmentFees?: string

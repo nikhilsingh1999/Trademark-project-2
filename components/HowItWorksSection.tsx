@@ -76,7 +76,7 @@ const comparisonData = [
       bgColor: "bg-red-50",
     },
     ourWay: {
-      icon: <Zap className="w-6 h-6" />,
+      icon: <IndianRupee className="w-6 h-6" />,
       title: "Zero Service Charges",
       description: "Pay only government fees",
       color: "text-green-600",
@@ -93,7 +93,7 @@ const comparisonData = [
       bgColor: "bg-red-50",
     },
     ourWay: {
-      icon: <TrendingUp className="w-6 h-6" />,
+      icon: <Zap className="w-6 h-6" />,
       title: "Lightning Fast",
       description: "7-15 days with real-time updates",
       color: "text-green-600",
@@ -138,7 +138,7 @@ const comparisonData = [
 
 export default function HowItWorksSection() {
   const [activeStep, setActiveStep] = useState(0)
-  const [activeComparison, setActiveComparison] = useState(0)
+ const [activeCard, setActiveCard] = useState(null);
 
   return (
     <div className="py-12 sm:py-16 lg:py-10 bg-gradient-to-br from-slate-50 via-white to-blue-50/30 relative overflow-hidden">
@@ -157,9 +157,9 @@ export default function HowItWorksSection() {
         <div className="text-center mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2 bg-gradient-to-r from-[#FFC24F]/20 to-[#1B4061]/20 backdrop-blur-sm px-4 sm:px-6 py-2 sm:py-3 rounded-full mb-4 sm:mb-6 border border-[#FFC24F]/30">
             <Zap className="h-4 sm:h-5 w-4 sm:w-5 text-[#1B4061]" />
-            <span className="text-xs sm:text-sm font-bold text-[#1B4061] tracking-wide">STREAMLINED PROCESS</span>
+            <span className="text-xs sm:text-sm font-bold text-[#1B4061] tracking-wide">Our 4 steps process</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-6xl font-bold font-serif  text-deep-blue mb-4 sm:mb-6 leading-none px-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-6xl font-bold font-poppins  text-deep-blue mb-4 sm:mb-6 leading-none px-4">
             Your Legal Journey Made Simple
           </h2>
           <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed px-4">
@@ -170,7 +170,7 @@ export default function HowItWorksSection() {
 
         {/* Steps Section - Moved to Top */}
         <div className="relative mb-16 sm:mb-20">
-          <div className="text-center mb-8 sm:mb-12">
+          {/* <div className="text-center mb-8 sm:mb-12">
             <div className="inline-flex items-center gap-2 bg-gradient-to-r from-[#FFC24F]/20 to-[#1B4061]/20 backdrop-blur-sm px-4 sm:px-6 py-2 sm:py-3 rounded-full mb-4 sm:mb-6 border border-[#FFC24F]/30">
               <Sparkles className="h-4 sm:h-5 w-4 sm:w-5 text-[#1B4061]" />
               <span className="text-xs sm:text-sm font-bold text-[#1B4061] tracking-wide">STEP-BY-STEP GUIDE</span>
@@ -183,7 +183,7 @@ export default function HowItWorksSection() {
               <span className="font-bold text-[#1B4061]">50,000+ businesses</span> achieve their legal goals
               effortlessly
             </p>
-          </div>
+          </div> */}
 
           {/* Desktop Timeline */}
           <div className="hidden lg:block absolute top-32 left-0 right-0 h-1 bg-gradient-to-r from-[#1B4061]/20 via-[#FFC24F]/40 to-[#1B4061]/20 rounded-full"></div>
@@ -264,141 +264,114 @@ export default function HowItWorksSection() {
         </div>
 
         {/* Traditional vs Our Way Comparison - Moved to Bottom */}
-        <div className="mb-12 sm:mb-16">
-          <div className="text-center mb-8 sm:mb-12">
-            <div className="inline-flex items-center gap-2 bg-gradient-to-r from-red-100 to-green-100 backdrop-blur-sm px-4 sm:px-6 py-2 sm:py-3 rounded-full mb-4 sm:mb-6 border border-slate-200">
-              <ArrowUpDown className="h-4 sm:h-5 w-4 sm:w-5 text-[#1B4061]" />
-              <span className="text-xs sm:text-sm font-bold text-[#1B4061] tracking-wide">COMPARISON ANALYSIS</span>
-            </div>
-            <h3 className="text-2xl sm:text-3xl lg:text-5xl font-bold text-deep-blue font-serif mb-4 sm:mb-6 leading-tight px-4">
-              Why Choose Our Revolutionary Approach?
-            </h3>
-            <p className="text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed px-4">
-              Compare the <span className="font-bold text-red-600">outdated traditional methods</span> with our{" "}
-              <span className="font-bold text-green-600">modern, customer-centric solution</span> and see the dramatic
-              difference
-            </p>
+            <div className="w-full bg-gradient-to-br from-slate-50 via-white to-blue-50 py-12 sm:py-16 lg:py-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Header */}
+        <div className="text-center mb-10 sm:mb-14">
+          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-50 to-indigo-50 px-5 py-2.5 rounded-full mb-5 border border-blue-200 shadow-sm">
+            <ArrowRight className="h-5 w-5 text-deep-blue" />
+            <span className="text-sm font-bold text-deep-blue tracking-wide">WHY CHOOSE US?</span>
           </div>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight">
+            Traditional vs Our Smart Solution
+          </h2>
+          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+            See the dramatic difference between <span className="font-semibold text-gray-700">old methods</span> and our{" "}
+            <span className="font-semibold text-green-600">modern approach</span>
+          </p>
+        </div>
 
-          <div className="bg-white/90 backdrop-blur-sm rounded-3xl p-4 sm:p-8 shadow-2xl border border-white/50">
-            {/* Comparison Headers */}
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-8 mb-6 sm:mb-8">
-              <div className="lg:col-span-1"></div>
-              <div className="text-center">
-                <div className="flex items-center justify-center gap-2 mb-2">
-                  <Frown className="w-5 sm:w-6 h-5 sm:h-6 text-red-500" />
-                  <h4 className="text-lg sm:text-xl font-bold text-red-600">Traditional Legal Services</h4>
-                </div>
-                <p className="text-xs sm:text-sm text-slate-500">Expensive • Slow • Complicated</p>
+        {/* Two Card Layout - Responsive */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 mb-8">
+          {/* CONS Card - Traditional Services */}
+          <div 
+            className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-3xl p-6 sm:p-8 border-2 border-gray-200 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-[1.02]"
+            onMouseLeave={() => setActiveCard(null)}
+          >
+            {/* Card Header */}
+            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 mb-6 pb-4 border-b-2 border-gray-300">
+              <div className="p-3 bg-gray-600 rounded-2xl shadow-lg">
+                <X className="w-7 h-7 sm:w-8 sm:h-8 text-white" />
               </div>
-              <div className="text-center">
-                <div className="flex items-center justify-center gap-2 mb-2">
-                  <Smile className="w-5 sm:w-6 h-5 sm:h-6 text-green-500" />
-                  <h4 className="text-lg sm:text-xl font-bold text-green-600">Our Smart Solution</h4>
-                </div>
-                <p className="text-xs sm:text-sm text-slate-500">Free • Fast • Simple</p>
+              <div className="flex-1">
+                <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-800">Traditional Legal Services</h3>
+                <p className="text-sm text-gray-600 font-medium mt-1">Expensive • Slow • Complicated</p>
               </div>
             </div>
 
-            {/* Comparison Items */}
-            <div className="space-y-4 sm:space-y-6">
+            {/* Cons List */}
+            <div className="space-y-3">
               {comparisonData.map((item, index) => (
-                <div
+                <div 
                   key={index}
-                  className={`grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-6 p-4 sm:p-6 rounded-2xl transition-all duration-300 cursor-pointer ${
-                    activeComparison === index
-                      ? "bg-gradient-to-r from-[#FFC24F]/10 to-[#1B4061]/10 shadow-lg scale-105"
-                      : "hover:bg-slate-50"
-                  }`}
-                  onClick={() => setActiveComparison(index)}
+                  className="bg-white rounded-lg p-3 sm:p-4 border-l-4 border-gray-400 shadow-sm hover:shadow-md transition-all duration-200"
                 >
-                  {/* Aspect */}
-                  <div className="flex items-center justify-center lg:justify-start">
-                    <h5 className="text-base sm:text-lg font-bold text-[#1B4061]">{item.aspect}</h5>
-                  </div>
-
-                  {/* Traditional Way */}
-                  <div
-                    className={`${item.traditional.bgColor} rounded-xl p-3 sm:p-4 border-2 border-red-200 relative overflow-hidden`}
-                  >
-                    <div className="absolute top-2 right-2">
-                      <X className="w-3 sm:w-4 h-3 sm:h-4 text-red-500" />
-                    </div>
-                    <div className="flex items-start gap-2 sm:gap-3">
-                      <div className={`p-1.5 sm:p-2 rounded-lg bg-white ${item.traditional.color}`}>
-                        {item.traditional.icon}
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <h6 className={`font-bold ${item.traditional.color} mb-1 text-sm sm:text-base`}>
-                          {item.traditional.title}
-                        </h6>
-                        <p className="text-xs sm:text-sm text-slate-600">{item.traditional.description}</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Our Way */}
-                  <div
-                    className={`${item.ourWay.bgColor} rounded-xl p-3 sm:p-4 border-2 border-green-200 relative overflow-hidden`}
-                  >
-                    <div className="absolute top-2 right-2">
-                      <CheckCircle className="w-3 sm:w-4 h-3 sm:h-4 text-green-500" />
-                    </div>
-                    <div className="flex items-start gap-2 sm:gap-3">
-                      <div className={`p-1.5 sm:p-2 rounded-lg bg-white ${item.ourWay.color}`}>{item.ourWay.icon}</div>
-                      <div className="flex-1 min-w-0">
-                        <h6 className={`font-bold ${item.ourWay.color} mb-1 text-sm sm:text-base`}>
-                          {item.ourWay.title}
-                        </h6>
-                        <p className="text-xs sm:text-sm text-slate-600">{item.ourWay.description}</p>
-                      </div>
+                  <div className="flex items-start gap-2 sm:gap-3">
+                    <X className="w-4 h-4 text-gray-500 flex-shrink-0 mt-0.5" />
+                    <div className="flex-1 min-w-0">
+                      <h4 className="font-bold text-gray-800 text-sm sm:text-base mb-1">{item.traditional.title}</h4>
+                      <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{item.traditional.description}</p>
                     </div>
                   </div>
                 </div>
               ))}
             </div>
 
-            {/* Bottom Summary */}
-            <div className="mt-6 sm:mt-8 text-center bg-gradient-to-r from-[#1B4061] to-[#1B4061]/90 rounded-2xl p-4 sm:p-6 text-white">
-              <h4 className="text-lg sm:text-xl font-bold mb-2">🎉 The Amazing Result?</h4>
-              <p className="text-[#FFC24F] text-base sm:text-lg font-semibold">
-                Save ₹15,000+ and complete your legal work 3x faster with zero hassle!
+            {/* Card Footer */}
+            <div className="mt-6 p-4 bg-gray-200 rounded-xl border border-gray-300">
+              <p className="text-center text-gray-700 font-semibold text-sm sm:text-base">
+                ❌ Outdated, expensive, and time-consuming
+              </p>
+            </div>
+          </div>
+
+          {/* PROS Card - Our Solution */}
+          <div 
+            className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-6 sm:p-8 border-2 border-green-200 shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-[1.02]"
+            onMouseLeave={() => setActiveCard(null)}
+          >
+            {/* Card Header */}
+            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 mb-6 pb-4 border-b-2 border-green-200">
+              <div className="p-3 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl shadow-lg">
+                <Smile className="w-7 h-7 sm:w-8 sm:h-8 text-white" />
+              </div>
+              <div className="flex-1">
+                <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold text-green-700">Our Smart Solution</h3>
+                <p className="text-sm text-green-600 font-medium mt-1">Free • Fast • Simple</p>
+              </div>
+            </div>
+
+            {/* Pros List */}
+            <div className="space-y-3">
+              {comparisonData.map((item, index) => (
+                <div 
+                  key={index}
+                  className="bg-white rounded-lg p-3 sm:p-4 border-l-4 border-green-400 shadow-sm hover:shadow-md transition-all duration-200"
+                >
+                  <div className="flex items-start gap-2 sm:gap-3">
+                    <CheckCircle className="w-4 h-4 text-green-500 flex-shrink-0 mt-0.5" />
+                    <div className="flex-1 min-w-0">
+                      <h4 className="font-bold text-green-700 text-sm sm:text-base mb-1">{item.ourWay.title}</h4>
+                      <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{item.ourWay.description}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* Card Footer */}
+            <div className="mt-6 p-4 bg-gradient-to-r from-green-200 to-emerald-200 rounded-xl border border-green-300">
+              <p className="text-center text-green-800 font-semibold text-sm sm:text-base">
+                ✅ Modern, efficient, and user-friendly
               </p>
             </div>
           </div>
         </div>
 
-        {/* CTA Section */}
-        {/* <div className="text-center bg-gradient-to-r from-[#1B4061] to-[#1B4061]/90 rounded-3xl p-8 sm:p-12 relative overflow-hidden shadow-2xl">
-          <div className="absolute inset-0 bg-gradient-to-r from-[#FFC24F]/10 to-transparent"></div>
-          <div className="absolute top-0 right-0 w-24 sm:w-32 h-24 sm:h-32 bg-[#FFC24F]/20 rounded-full blur-2xl"></div>
-          <div className="relative z-10">
-            <h3 className="text-2xl sm:text-3xl font-bold text-white mb-4">Ready to Experience the Difference?</h3>
-            <p className="text-white/90 mb-6 sm:mb-8 max-w-2xl mx-auto text-base sm:text-lg px-4">
-              Join thousands of smart businesses who have revolutionized their legal processes with our expert services
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button
-                asChild
-                size="lg"
-                className="bg-gradient-to-r from-[#FFC24F] to-[#FFC24F]/90 hover:from-[#FFC24F]/90 hover:to-[#FFC24F] text-[#1B4061] px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg shadow-xl hover:shadow-2xl transition-all duration-300 font-bold hover:scale-105"
-              >
-                <Link href="/services">
-                  Start Your Journey
-                  <ArrowRight className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
-                </Link>
-              </Button>
-              <Button
-                asChild
-                size="lg"
-                variant="outline"
-                className="border-2 border-white text-white hover:bg-white hover:text-[#1B4061] px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg transition-all duration-300 bg-transparent font-bold hover:scale-105"
-              >
-                <Link href="/contact">Schedule Consultation</Link>
-              </Button>
-            </div>
-          </div>
-        </div> */}
+        
+       
+      </div>
+    </div>
       </div>
     </div>
   )

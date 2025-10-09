@@ -2,6 +2,7 @@
 
 import { Users, Award, Shield, Star, Sparkles, TrendingUp, Clock } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
+import StatCounter from "./StatCounter"
 
 const WhyChooseUsSection = () => {
   const whyChooseUs = [
@@ -130,18 +131,23 @@ const WhyChooseUsSection = () => {
             <h3 className="text-3xl font-bold text-white mb-8">Trusted by Thousands</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
               {[
-                { number: "50,000+", label: "Happy Clients" },
-                { number: "1,00,000+", label: "Services Completed" },
-                { number: "99.9%", label: "Success Rate" },
-                { number: "10+", label: "Years Experience" },
+                { number: 500, label: "Happy Clients" ,suffix : "+"},
+                { number: 1000, label: "Services Completed" ,suffix : "+" },
+                { number: 99.9, label: "Success Rate"  , suffix : "%"},
+                { number: 5, label: "Years Experience" , suffix : "+"},
               ].map((stat, index) => (
-                <div key={index} className="group">
-                  <div className="text-4xl font-bold text-[#FFC24F] mb-2 group-hover:scale-110 transition-transform duration-300">
-                    {stat.number}
-                  </div>
-                  <div className="text-white/80 text-sm font-medium">{stat.label}</div>
-                </div>
-              ))}
+  <div key={index} className="group text-center">
+    <div className="text-4xl font-bold text-[#FFC24F] mb-2 group-hover:scale-110 transition-transform duration-300">
+      <StatCounter
+        endValue={stat.number}
+        duration={600}       // adjust speed
+        increment={stat.number > 100 ? 10 : 1}  // faster for big numbers
+        suffix={stat.suffix || ""}
+      />
+    </div>
+    <div className="text-white/80 text-sm font-medium">{stat.label}</div>
+  </div>
+))}
             </div>
           </div>
         </div>

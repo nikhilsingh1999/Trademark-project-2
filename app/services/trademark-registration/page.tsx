@@ -30,7 +30,7 @@ export default function TrademarkRegistrationPage() {
   const [isVideoPlaying, setIsVideoPlaying] = useState(false)
 
   const service = trademarkRegistrationService
-
+  
   // const ServiceIconComponent = IconMap[service.icon as IconName] || IconMap.Default
 
 

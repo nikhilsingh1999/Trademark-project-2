@@ -31,9 +31,8 @@ const ServicesSection = () => {
   const categories = [
     // { id: "all", name: "All Services", icon: <Briefcase className="h-4 w-4" /> },
     { id: "ip", name: "Intellectual Property", icon: <Shield className="h-4 w-4" /> },
-    { id: "taxation", name: "Taxation", icon: <Calculator className="h-4 w-4" /> },
     { id: "registration", name: "Registration", icon: <Building className="h-4 w-4" /> },
-    { id: "compliance", name: "Compliance", icon: <Users className="h-4 w-4" /> },
+    { id: "taxation", name: "Taxation", icon: <Calculator className="h-4 w-4" /> },
   ]
 
   const services = [
@@ -144,26 +143,26 @@ const ServicesSection = () => {
     },
 
     // Compliance Services
-    {
-      category: "compliance",
-      icon: <Users className="h-8 w-8 text-white" />,
-      title: "Legal Compliance",
-      description: "End-to-end legal compliance solutions to keep your business legally compliant.",
-      price: "₹0",
-      features: ["Compliance Calendar", "Legal Notices", "Documentation", "Expert Support"],
-      href: "/services/legal-compliance",
-      zeroCharge: true,
-    },
-    {
-      category: "compliance",
-      icon: <Shield className="h-8 w-8 text-white" />,
-      title: "Annual Compliance",
-      description: "Complete annual compliance package for companies including ROC filings and audits.",
-      price: "₹0",
-      features: ["ROC Filing", "Annual Returns", "Board Resolutions", "Audit Support"],
-      href: "/services/annual-compliance",
-      zeroCharge: true,
-    },
+    // {
+    //   category: "compliance",
+    //   icon: <Users className="h-8 w-8 text-white" />,
+    //   title: "Legal Compliance",
+    //   description: "End-to-end legal compliance solutions to keep your business legally compliant.",
+    //   price: "₹0",
+    //   features: ["Compliance Calendar", "Legal Notices", "Documentation", "Expert Support"],
+    //   href: "/services/legal-compliance",
+    //   zeroCharge: true,
+    // },
+    // {
+    //   category: "compliance",
+    //   icon: <Shield className="h-8 w-8 text-white" />,
+    //   title: "Annual Compliance",
+    //   description: "Complete annual compliance package for companies including ROC filings and audits.",
+    //   price: "₹0",
+    //   features: ["ROC Filing", "Annual Returns", "Board Resolutions", "Audit Support"],
+    //   href: "/services/annual-compliance",
+    //   zeroCharge: true,
+    // },
   ]
 
   const getFilteredServices = () => {
@@ -172,8 +171,8 @@ const ServicesSection = () => {
       const ipServices = services.filter((s) => s.category === "ip").slice(0, 3)
       const taxServices = services.filter((s) => s.category === "taxation").slice(0, 3)
       const regServices = services.filter((s) => s.category === "registration").slice(0, 3)
-      const compServices = services.filter((s) => s.category === "compliance").slice(0, 3)
-      return [...ipServices, ...taxServices, ...regServices, ...compServices]
+      // const compServices = services.filter((s) => s.category === "compliance").slice(0, 3)
+      return [...ipServices, ...taxServices, ...regServices]
     }
     return services.filter((service) => service.category === activeCategory).slice(0, 3)
   }
@@ -195,13 +194,13 @@ const ServicesSection = () => {
       <div className="container mx-auto px-4 md:px-8 lg:px-32">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-[#FFC24F]/20 to-deep-blue/20 backdrop-blur-sm px-6 py-3 rounded-full mb-6 border border-[#FFC24F]/30 ">
+          {/* <div className="inline-flex items-center gap-2 bg-gradient-to-r from-[#FFC24F]/20 to-deep-blue/20 backdrop-blur-sm px-6 py-3 rounded-full mb-6 border border-[#FFC24F]/30 ">
             <Gift className="h-5 w-5 text-deep-blue" />
             <span className="text-sm font-bold text-deep-blue tracking-wide">₹0 SERVICE CHARGES</span>
             <Sparkles className="h-4 w-4 text-[#FFC24F] animate-pulse" />
-          </div>
+          </div> */}
           <h2 className="text-4xl md:text-6xl font-poppins font-bold bg-gradient-to-r from-deep-blue to-deep-blue/80 bg-clip-text text-transparent mb-6 leading-tight">
-            Premium Business Solutions
+            Smart Solutions for Modern Businesses
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
             Expert legal, compliance, and business services with{" "}
@@ -210,7 +209,7 @@ const ServicesSection = () => {
         </div>
 
         {/* Zero Charge Highlight Banner */}
-        <div className="bg-gradient-to-r from-deep-blue to-deep-blue/90 rounded-2xl p-8 mb-12 relative overflow-hidden">
+        <div className="bg-deep-blue rounded-2xl p-8 mb-12 relative overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-r from-[#FFC24F]/10 to-transparent"></div>
           <div className="relative z-10 text-center">
             <div className="flex items-center justify-center gap-3 mb-4">
@@ -247,7 +246,7 @@ const ServicesSection = () => {
           {filteredServices.map((service, index) => (
             <Card
               key={index}
-              className="group relative overflow-hidden border-0 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 hover:scale-105 bg-white/90 backdrop-blur-sm"
+              className="group relative overflow-hidden border-0 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 hover:scale-105 bg-white/90 rounded-3xl backdrop-blur-sm"
             >
               {/* Gradient Background */}
               <div className="absolute inset-0 bg-gradient-to-br from-deep-blue/5 to-[#FFC24F]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -310,7 +309,7 @@ const ServicesSection = () => {
               size="lg"
               className="bg-gradient-to-r from-[#FFC24F] to-[#FFC24F]/90 hover:from-deep-blue hover:to-deep-blue/90 text-deep-blue hover:text-white px-8 py-4 text-lg shadow-xl hover:shadow-2xl transition-all duration-300 font-bold"
             >
-              <Link href={`/services/${activeCategory}`}>
+              <Link href='/services'>
                 View All {categories.find((c) => c.id === activeCategory)?.name} Services
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Link>

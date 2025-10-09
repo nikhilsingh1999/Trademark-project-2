@@ -4,7 +4,7 @@ export default function ExpertsCTA() {
   return (
     <section className="w-full px-4 py-8 md:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl">
-        <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#1B4061] to-[#1B4061]/90
+        <div className="relative overflow-hidden rounded-2xl bg-deep-blue
 
  px-8 py-12 md:px-12 lg:px-16 lg:py-16">
           <div className="relative z-10 flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">

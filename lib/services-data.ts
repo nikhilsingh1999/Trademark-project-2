@@ -587,6 +587,30 @@ export const allServicesData = [
             price: "₹2,999",
             timeline: "2-3 Days",
             icon: "UserCircle"
+          },
+          {
+            name: "Startup India Registration",
+            href: "/services/startup-india-registration",
+            description: "Simplest way to start your business.",
+            price: "₹2,999",
+            timeline: "2-3 Days",
+            icon: "UserCircle"
+          },
+          {
+            name: "Partnership Firm",
+            href: "/services/partnership-firm",
+            description: "Simplest way to start your business.",
+            price: "₹2,999",
+            timeline: "2-3 Days",
+            icon: "UserCircle"
+          },
+          {
+            name: "Nidhi Company",
+            href: "/services/nidhi-company",
+            description: "Simplest way to start your business.",
+            price: "₹2,999",
+            timeline: "2-3 Days",
+            icon: "UserCircle"
           }
         ]
       },

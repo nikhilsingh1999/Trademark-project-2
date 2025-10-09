@@ -58,33 +58,30 @@ export default function SectionNavigation({ sections }: SectionNavigationProps) 
   }
 
   return (
-    <nav className="sticky top-16 z-40 bg-light-orange dark:bg-deep-blue border border-brand-orange dark:border-purple-800 rounded-xl shadow-md">
-      <div
-        ref={scrollerRef}
-        className="w-full px-4 overflow-x-auto whitespace-nowrap
-                   [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
-      >
-        <ul className="inline-flex min-w-max items-center justify-center gap-16 text-lg font-medium text-gray-700 dark:text-gray-300">
-          {sections.map((section) => (
-            <li key={section.id}>
-              <Link href={`#${section.id}`} legacyBehavior>
-                <a
-                  ref={(el) => (itemRefs.current[section.id] = el)}
-                  onClick={(e) => handleClick(e, section.id)}
-                  className={cn(
-                    "block py-2 px-4 rounded-lg transition-colors duration-200",
-                    activeSection === section.id
-                      ? "bg-brand-orange dark:bg-purple-800 text-deep-blue dark:text-white font-bold"
-                      : "hover:bg-brand-orange/20 dark:hover:bg-purple-800/20 hover:text-deep-blue dark:hover:text-brand-orange"
-                  )}
-                >
-                  {section.title}
-                </a>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </div>
-    </nav>
+  <nav className="sticky top-16 z-40 bg-light-orange dark:bg-deep-blue border border-brand-orange dark:border-purple-800 rounded-xl shadow-md">
+  <div className="px-4 w-full">
+    <ul className="flex items-center justify-between w-full text-lg font-medium text-gray-700 dark:text-gray-300">
+      {sections.map((section) => (
+        <li key={section.id} className="flex-1 text-center">
+          <Link href={`#${section.id}`} legacyBehavior>
+            <a
+              ref={(el) => (itemRefs.current[section.id] = el)}
+              onClick={(e) => handleClick(e, section.id)}
+              className={cn(
+                "block py-2 px-4 rounded-lg transition-colors duration-200",
+                activeSection === section.id
+                  ? "bg-brand-orange dark:bg-purple-800 text-deep-blue dark:text-white font-bold"
+                  : "hover:bg-brand-orange/20 dark:hover:bg-purple-800/20 hover:text-deep-blue dark:hover:text-brand-orange"
+              )}
+            >
+              {section.title}
+            </a>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  </div>
+</nav>
+
   )
 }

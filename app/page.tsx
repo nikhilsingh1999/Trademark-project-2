@@ -9,6 +9,7 @@ import ExpertsCTA from '@/components/ExpertsCTA';
 import ProfessionalServices from '@/components/professional-services';
 import FindYourClassTool from '@/components/find-your-class-tool';
 import WhyCustomersLoveUs from '@/components/why-customers-love-us';
+import ProfessionalSupport from '@/components/ProfessionalSupport';
 
 export default function Home() {
 
@@ -20,13 +21,13 @@ export default function Home() {
       <ProfessionalServices />
 
       {/* Services Section */}
+      <HowItWorksSection />
       <ServicesSection />
 
-      <HowItWorksSection />
+      <ProfessionalSupport />
 
       {/* Why Choose Us Section */}
-      <ExpertsCTA />
-      <FindYourClassTool />
+      {/* <FindYourClassTool /> */}
 
       {/* Testimonials Section */}
       {/* Experts CTA Section */}
@@ -34,6 +35,7 @@ export default function Home() {
       <WhyChooseUs />
       <WhyChooseUsSection />
       <TestimonialsSection />
+      <ExpertsCTA />
       <WhyCustomersLoveUs />
 
       {/* Why Customers Love Us Section */}

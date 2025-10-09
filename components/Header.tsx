@@ -74,6 +74,9 @@ const Header = () => {
             { name: "Limited Liability Partnership", href: "/services/llp" },
             { name: "One Person Company", href: "/services/opc" },
             { name: "Sole Proprietorship", href: "/services/sole-proprietorship" },
+            { name: "Partnerrship Firm", href: "/services/partnership-firm" },
+            { name: "Startup India Registration", href: "/services/startup-india-registration" },
+            { name: "Nidhi Company", href: "/services/nidhi-company" },
           ],
         },
         FSSAI: {

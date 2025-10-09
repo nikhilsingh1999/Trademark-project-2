@@ -963,7 +963,7 @@ export default function FindYourClassTool() {
         </Card>
 
         {/* Bottom CTA */}
-        <div className="mt-16 text-center bg-gradient-to-r from-deep-blue to-deep-blue/90 rounded-3xl p-8 relative overflow-hidden shadow-2xl">
+        {/* <div className="mt-16 text-center bg-gradient-to-r from-deep-blue to-deep-blue/90 rounded-3xl p-8 relative overflow-hidden shadow-2xl">
           <div className="absolute inset-0 bg-gradient-to-r from-[#FFC24F]/10 to-transparent"></div>
           <div className="absolute top-0 right-0 w-32 h-32 bg-[#FFC24F]/20 rounded-full blur-2xl"></div>
           <div className="relative z-10">
@@ -979,7 +979,7 @@ export default function FindYourClassTool() {
               <Link href="/contact">Schedule a Free Consultation</Link>
             </Button>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   )

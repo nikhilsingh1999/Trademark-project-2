@@ -24,7 +24,7 @@ export default function ServicesPage() {
           </svg>
         </div>
         <div className="container mx-auto px-4 text-center relative z-10">
-          <h1 className="text-4xl font-serrif tracking-tight sm:text-5xl md:text-6xl lg:text-7xl leading-tight ">
+          <h1 className="text-4xl font-serif tracking-tight sm:text-5xl md:text-6xl lg:text-7xl leading-tight ">
             Empowering Your Business with Expert Services
           </h1>
           <p className="mt-6 text-lg md:text-xl lg:text-2xl max-w-3xl mx-auto opacity-90">
