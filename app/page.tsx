@@ -7,14 +7,14 @@ import WhyChooseUs from '@/components/WhyChooseUs';
 import HowItWorksSection from '@/components/HowItWorksSection';
 import ExpertsCTA from '@/components/ExpertsCTA';
 import ProfessionalServices from '@/components/professional-services';
-import FindYourClassTool from '@/components/find-your-class-tool';
 import WhyCustomersLoveUs from '@/components/why-customers-love-us';
 import ProfessionalSupport from '@/components/ProfessionalSupport';
+import Contactform from '@/components/Contactform';
 
 export default function Home() {
 
   return (
-    <div className="space-y-0 md:px-6 lg:px-0 ">
+    <div className="space-y-0 lg:px-0 ">
       {/* Hero Section */}
       <HeroSection />
 
@@ -25,9 +25,9 @@ export default function Home() {
       <ServicesSection />
 
       <ProfessionalSupport />
+      <Contactform />
+     
 
-      {/* Why Choose Us Section */}
-      {/* <FindYourClassTool /> */}
 
       {/* Testimonials Section */}
       {/* Experts CTA Section */}

@@ -8,7 +8,7 @@ const services = [
     icon: Scale,
     title: "Talk to Lawyer",
     description: "Provide legal advice, draft contracts, handle litigation, and offer legal representation.",
-    color: "bg-yellow-400", 
+    color: "bg-brand-orange", 
     href: "/contact",
   },
   {
@@ -44,7 +44,7 @@ export default function ProfessionalServices() {
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <div className="mb-12 text-center lg:mb-16">
-          <h2 className="mx-auto max-w-4xl text-3xl font-bold text-deep-blue md:text-3xl lg:text-4xl lg:leading-tight font-sans">
+          <h2 className="text-4xl md:text-5xl font-poppins font-bold text-deep-blue  mb-6 leading-tight">
             100+ Verified CA, CS, and Legal Experts Ready to Streamline Your Business Operations.
           </h2>
         </div>

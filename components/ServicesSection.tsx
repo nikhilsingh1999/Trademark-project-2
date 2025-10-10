@@ -191,7 +191,7 @@ const ServicesSection = () => {
       <div className="absolute top-40 right-20 w-6 h-6 bg-deep-blue rounded-full animate-bounce opacity-40"></div>
       <div className="absolute bottom-40 left-20 w-3 h-3 bg-[#FFC24F] rounded-full animate-ping opacity-50"></div>
 
-      <div className="container mx-auto px-4 md:px-8 lg:px-32">
+      <div className=" px-4 md:px-8 lg:px-28">
         {/* Header */}
         <div className="text-center mb-16">
           {/* <div className="inline-flex items-center gap-2 bg-gradient-to-r from-[#FFC24F]/20 to-deep-blue/20 backdrop-blur-sm px-6 py-3 rounded-full mb-6 border border-[#FFC24F]/30 ">
@@ -199,7 +199,7 @@ const ServicesSection = () => {
             <span className="text-sm font-bold text-deep-blue tracking-wide">₹0 SERVICE CHARGES</span>
             <Sparkles className="h-4 w-4 text-[#FFC24F] animate-pulse" />
           </div> */}
-          <h2 className="text-4xl md:text-6xl font-poppins font-bold bg-gradient-to-r from-deep-blue to-deep-blue/80 bg-clip-text text-transparent mb-6 leading-tight">
+          <h2 className="text-4xl md:text-6xl font-poppins font-bold text-deep-blue  mb-6 leading-tight">
             Smart Solutions for Modern Businesses
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
@@ -318,12 +318,12 @@ const ServicesSection = () => {
         )}
 
         {/* Simple Navigation Hint - Replace the entire CTA section with this */}
-        <div className="text-center">
+        {/* <div className="text-center">
           <p className="text-slate-600 text-lg">
             Want to see how it works?
             <span className="text-deep-blue font-semibold ml-2">Scroll down to learn our simple 4-step process →</span>
           </p>
-        </div>
+        </div> */}
       </div>
     </section>
   )

@@ -1,4 +1,5 @@
 import { ChevronRight } from "lucide-react"
+import Link from "next/link"
 
 export default function ExpertsCTA() {
   return (
@@ -18,10 +19,12 @@ export default function ExpertsCTA() {
               </p>
             </div>
             <div className="flex-shrink-0">
-              <button className="inline-flex items-center gap-2 rounded-lg bg-brand-orange px-6 py-3 text-lg font-semibold text-white transition-all duration-200 hover:bg-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 focus:ring-offset-transparent md:px-8 md:py-4">
+              <Link 
+              href="/contact"
+              className="inline-flex items-center gap-2 rounded-lg bg-brand-orange px-6 py-3 text-lg font-semibold text-deep-blue transition-all duration-200 hover:bg-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-500 focus:ring-offset-2 focus:ring-offset-transparent md:px-8 md:py-4">
                 Call Us Now
                 <ChevronRight className="h-5 w-5" />
-              </button>
+              </Link>
             </div>
           </div>
 

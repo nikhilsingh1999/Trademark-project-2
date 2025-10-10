@@ -71,7 +71,7 @@ export default function WhyCustomersLoveUs() {
       viewBox="0 0 200 200"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      className="w-32 h-32 md:w-48 md:h-48 lg:w-64 lg:h-64 animate-pulse-slow"
+      className="w-24 h-24 sm:w-32 sm:h-32 md:w-48 md:h-48 lg:w-64 lg:h-64 animate-pulse-slow"
     >
       <path
         d="M100 0L125 50L100 100L75 50L100 0Z"
@@ -98,32 +98,33 @@ export default function WhyCustomersLoveUs() {
 
   {/* Circular Dashed Path */}
   <div className="absolute inset-0 flex items-center justify-center">
-    <div className="w-64 h-64 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px] rounded-full border-2 border-dashed border-r-0 border-b-0 border-slate-300 animate-spin-slow"></div>
+    <div className="w-56 h-56 sm:w-64 sm:h-64 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px] rounded-full border-2 border-dashed border-r-0 border-b-0 border-slate-300 animate-spin-slow"></div>
   </div>
 
-  {/* Stats positioned at corners */}
+  {/* Stats positioned at 4 corners */}
   {stats.map((stat, index) => (
     <div
       key={index}
-      className={`absolute bg-white/90 backdrop-blur-sm rounded-xl p-4 text-center shadow-lg border border-white/50 hover:shadow-xl hover:scale-105 transition-all duration-300 z-20
+      className={`absolute bg-white/90 backdrop-blur-sm rounded-xl px-3 py-2 sm:px-4 sm:py-3 text-center shadow-lg border border-white/50 hover:shadow-xl hover:scale-105 transition-all duration-300 z-20
         ${
           index === 0
-            ? "top-0 left-1/2 -translate-x-1/2 -translate-y-1/2"           // Top center
+            ? "top-4 left-4 sm:top-6 sm:left-6" // top-left corner
             : index === 1
-            ? "right-0 top-1/2 translate-x-1/2 -translate-y-1/2"           // Right center
+            ? "top-4 right-4 sm:top-6 sm:right-6" // top-right corner
             : index === 2
-            ? "bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2"         // Bottom center
-            : "left-0 top-1/2 -translate-x-1/2 -translate-y-1/2"          // Left center
+            ? "bottom-4 left-4 sm:bottom-6 sm:left-6" // bottom-left corner
+            : "bottom-4 right-4 sm:bottom-6 sm:right-6" // bottom-right corner
         }
       `}
     >
-      <div className="text-2xl md:text-3xl font-bold text-[#1B4061] mb-1">
+      <div className="text-lg sm:text-2xl md:text-3xl font-bold text-[#1B4061] mb-1">
         {stat.value}
       </div>
-      <div className="text-slate-600 text-sm md:text-base">{stat.label}</div>
+      <div className="text-slate-600 text-xs sm:text-sm md:text-base">{stat.label}</div>
     </div>
   ))}
 </div>
+
 
 
           {/* Right Side: Benefits List */}

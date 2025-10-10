@@ -133,7 +133,7 @@ const Footer = () => {
 
   return (
     <footer className="bg-deep-blue text-white">
-      <div className="container mx-auto px-4 md:px-6 lg:px-10 py-16">
+      <div className=" px-4 md:px-6 lg:pl-28 py-12">
         <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
           {/* Right Section: Service Categories (Horizontal on Desktop, Collapsible on Mobile) */}
            <div className="lg:col-span-3 order-first lg:order-none">
@@ -193,16 +193,16 @@ const Footer = () => {
               <span className="text-xl font-bold ">Legal Dhara</span>
             </div>
             <p className="text-gray-300 text-sm mb-4 text-center">
-              Safe Ledger Private Limited
+              7th Floor, Rajani Bhawan,   
               <br />
-              #101, Oxford Towers, 139, HAL
+              OPPOSITE Hight court,
               <br />
-              Old Airport Rd, Kodihalli,
+              Mahtma Gandhi Road,
               <br />
-              Bengaluru, Karnataka 560008
+              Indore, Madhya Pradesh
             </p>
             <Link
-              href="https://www.google.com/maps/search/Safe+Ledger+Private+Limited"
+              href="https://www.google.com/maps/place/Rajani+Bhawan/@22.7207549,75.8736217,21z/data=!3m1!5s0x3962fd5ccd4738b7:0x43f7ab3bc8c63ba!4m14!1m7!3m6!1s0x3962fd142adf6897:0x3cc0d44dd1e68c4b!2sHigh+Court+of+Madhya+Pradesh+Bench+at+Indore!8m2!3d22.7192447!4d75.873654!16s%2Fm%2F0p8zy6h!3m5!1s0x3962fd144b8f674d:0x4731b4be84a3e4ee!8m2!3d22.7207836!4d75.873646!16s%2Fg%2F11c54dv0sf?entry=ttu&g_ep=EgoyMDI1MTAwNy4wIKXMDSoASAFQAw%3D%3D"
               target="_blank"
               rel="noopener noreferrer"
               className="flex  justify-center text-brand-orange hover:text-orange-300 transition-colors text-sm mb-6"
@@ -268,7 +268,7 @@ const Footer = () => {
             </p>
           </div>
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <div className="text-gray-300 text-sm">© 2024 Legal Dhara. All rights reserved.</div>
+            <div className="text-gray-300 text-sm">© 2025 Legal Dhara. All rights reserved.</div>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <Link href="/terms" className="text-gray-300 hover:text-white text-sm transition-colors">
                 Terms of Service

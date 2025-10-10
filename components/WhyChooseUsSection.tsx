@@ -56,10 +56,7 @@ const WhyChooseUsSection = () => {
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-br from-/10 to-[#FFC24F]/5 rounded-full blur-3xl opacity-60 -z-10"></div>
 
       {/* Floating Elements */}
-      <div className="absolute top-20 right-10 w-4 h-4 bg-[#FFC24F] rounded-full animate-pulse opacity-60"></div>
-      <div className="absolute top-60 left-20 w-6 h-6 bg- rounded-full animate-bounce opacity-40"></div>
-      <div className="absolute bottom-40 right-20 w-3 h-3 bg-[#FFC24F] rounded-full animate-ping opacity-50"></div>
-
+     
       <div className="container mx-auto px-4 md:px-6 lg:px-28">
      
 
@@ -124,8 +121,7 @@ const WhyChooseUsSection = () => {
 
         {/* Bottom Stats Section */}
         <div className="mt-16 bg-[linear-gradient(181.75deg,hsla(0,0%,44%,0.3)-57.28%,rgba(17,39,60,0.3)97.45%)] rounded-3xl p-8 relative overflow-hidden shadow-2xl">
-          <div className="absolute inset-0 bg-gradient-to-r from-[#FFC24F]/10 to-transparent"></div>
-          <div className="absolute top-0 right-0 w-32 h-32 bg-[#FFC24F]/20 rounded-full blur-2xl"></div>
+    
 
           <div className="relative z-10 text-center">
             <h3 className="text-3xl font-bold text-white mb-8">Trusted by Thousands</h3>

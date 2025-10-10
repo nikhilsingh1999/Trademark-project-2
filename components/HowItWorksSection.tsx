@@ -265,14 +265,14 @@ export default function HowItWorksSection() {
 
         {/* Traditional vs Our Way Comparison - Moved to Bottom */}
             <div className="w-full bg-gradient-to-br from-slate-50 via-white to-blue-50 py-12 sm:py-16 lg:py-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="  lg:px-8">
         {/* Header */}
         <div className="text-center mb-10 sm:mb-14">
           <div className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-50 to-indigo-50 px-5 py-2.5 rounded-full mb-5 border border-blue-200 shadow-sm">
             <ArrowRight className="h-5 w-5 text-deep-blue" />
             <span className="text-sm font-bold text-deep-blue tracking-wide">WHY CHOOSE US?</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 leading-tight">
+          <h2 className="text-4xl md:text-6xl font-poppins font-bold text-deep-blue  mb-6 leading-tight">
             Traditional vs Our Smart Solution
           </h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">

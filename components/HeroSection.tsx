@@ -41,46 +41,46 @@
 //           {/* Left Side - Form (Desktop) / Right Side - Form (Mobile) */}
 //           <div className="space-y-8 animate-fade-in order-2 md:order-1">
 //             {/* Quick Form */}
-//             <div className="bg-white p-6 lg:p-8 rounded-xl shadow-lg max-w-md lg:max-w-sm xl:max-w-md"
-//                  style={{ boxShadow: '0 4px 10px rgba(255, 255, 255, 0.3)' }}>
-//               <h3 className="text-xl font-semibold text-deep-blue mb-6 text-center">Get Expert Consultation</h3>
-//               <form onSubmit={handleSubmit} className="space-y-4">
-//                 <Input
-//                   placeholder="Full Name"
-//                   value={formData.name}
-//                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-//                   className="w-full h-12"
-//                 />
-//                 <Input
-//                   placeholder="Phone Number"
-//                   value={formData.phone}
-//                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-//                   className="w-full h-12"
-//                 />
-//                 <Input
-//                   placeholder="Email Address"
-//                   type="email"
-//                   value={formData.email}
-//                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-//                   className="w-full h-12"
-//                 />
-//                 <Select onValueChange={(value) => setFormData({ ...formData, service: value })}>
-//                   <SelectTrigger className="h-12">
-//                     <SelectValue placeholder="Select Service" />
-//                   </SelectTrigger>
-//                   <SelectContent>
-//                     <SelectItem value="trademark">Trademark Registration</SelectItem>
-//                     <SelectItem value="gst">GST Registration</SelectItem>
-//                     <SelectItem value="company">Company Registration</SelectItem>
-//                     <SelectItem value="tax">Tax Filing</SelectItem>
-//                     <SelectItem value="ipr">IPR Services</SelectItem>
-//                   </SelectContent>
-//                 </Select>
-//                 <Button type="submit" className="w-full h-12 bg-brand-orange hover:text-white text-gray-800 text-lg font-semibold">
-//                   Get Free Consultation
-//                 </Button>
-//               </form>
-//             </div>
+            // <div className="bg-white p-6 lg:p-8 rounded-xl shadow-lg max-w-md lg:max-w-sm xl:max-w-md"
+            //      style={{ boxShadow: '0 4px 10px rgba(255, 255, 255, 0.3)' }}>
+            //   <h3 className="text-xl font-semibold text-deep-blue mb-6 text-center">Get Expert Consultation</h3>
+            //   <form onSubmit={handleSubmit} className="space-y-4">
+            //     <Input
+            //       placeholder="Full Name"
+            //       value={formData.name}
+            //       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+            //       className="w-full h-12"
+            //     />
+            //     <Input
+            //       placeholder="Phone Number"
+            //       value={formData.phone}
+            //       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+            //       className="w-full h-12"
+            //     />
+            //     <Input
+            //       placeholder="Email Address"
+            //       type="email"
+            //       value={formData.email}
+            //       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+            //       className="w-full h-12"
+            //     />
+            //     <Select onValueChange={(value) => setFormData({ ...formData, service: value })}>
+            //       <SelectTrigger className="h-12">
+            //         <SelectValue placeholder="Select Service" />
+            //       </SelectTrigger>
+            //       <SelectContent>
+            //         <SelectItem value="trademark">Trademark Registration</SelectItem>
+            //         <SelectItem value="gst">GST Registration</SelectItem>
+            //         <SelectItem value="company">Company Registration</SelectItem>
+            //         <SelectItem value="tax">Tax Filing</SelectItem>
+            //         <SelectItem value="ipr">IPR Services</SelectItem>
+            //       </SelectContent>
+            //     </Select>
+            //     <Button type="submit" className="w-full h-12 bg-brand-orange hover:text-white text-gray-800 text-lg font-semibold">
+            //       Get Free Consultation
+            //     </Button>
+            //   </form>
+            // </div>
 //           </div>
 
 //           {/* Right Side - Image (Desktop) / Left Side - Image (Mobile) */}
@@ -246,13 +246,13 @@ export default function LegalDharaHero() {
     <div className="flex flex-col">
       {/* Hero Section */}
       <div className="flex-grow ">
-        <div className="px-4 sm:px-6 md:px-12 lg:px-24 pt-3">
+        <div className="px-4 sm:px-6  lg:px-24 pt-3">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             {/* Left Side - Text Content */}
             <div className="space-y-4 sm:space-y-6 text-left flex flex-col">
               <div className="space-y-2">
                 <p className="text-base sm:text-lg md:text-xl font-medium text-gray-800">
-                  Legal Dhara — Simplifying Legal Solutions for You.
+                  Legal <span className="text-brand-orange"> Dhara </span> — Simplifying Legal Solutions for You.
                 </p>
                 <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-gray-900 leading-tight">
                   All Legal Services
@@ -264,14 +264,17 @@ export default function LegalDharaHero() {
                 </h1>
               </div>
 
-              <p className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-800 leading-snug">
-                No hidden consultancy charges,
-                <br />
-                <span className="block text-lg sm:text-xl md:text-2xl lg:text-3xl font-medium mt-2">
-                  Get expert support from start to finish — fast, reliable, and
-                  hassle-free.
-                </span>
-              </p>
+           <p className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-800 leading-snug">
+  India’s First Legal Platform with
+  <span className="text-brand-orange font-bold"> ₹0 </span>
+  Service Charge
+  <br />
+  <span className="block text-lg sm:text-xl md:text-2xl lg:text-3xl font-medium mt-2">
+    Get expert support from start to finish — fast, reliable, and hassle-free.
+  </span>
+</p>
+
+
 
               <Link
                 href="/services"
@@ -308,8 +311,8 @@ export default function LegalDharaHero() {
 
       {/* Bottom Black Bar with Icons */}
       <div className="bg-deep-blue py-4">
-        <div className="container mx-auto px-4 sm:px-6">
-          <div className="grid grid-cols-3 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 text-white">
+        <div className=" px-4 sm:px-6 lg:px-24">
+          <div className="grid grid-cols-3 sm:grid-cols-3 lg:grid-cols-3 gap-6 sm:gap-8 text-white">
             {/* Trademark Registration */}
             <div className="flex flex-col items-center sm:flex-row sm:items-center gap-1 sm:gap-4 justify-center sm:justify-start">
               <ShieldCheck className="w-8 h-8 sm:w-10 sm:h-10" />
