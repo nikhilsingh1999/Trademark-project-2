@@ -2,6 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
+
 :root {
   --foreground-rgb: 0, 0, 0;
   --background-start-rgb: 214, 219, 220;
@@ -15,6 +16,18 @@
     --background-end-rgb: 0, 0, 0;
   }
 }
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+/* Tailwind-compatible class */
+.animate-blink {
+  display: inline-block; /* equivalent to inline-block in Tailwind */
+  animation: blink 1s infinite;
+}
+
 
 @layer base {
   :root {
