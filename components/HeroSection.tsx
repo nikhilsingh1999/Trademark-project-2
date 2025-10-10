@@ -207,6 +207,7 @@
 import { useEffect, useState } from "react";
 import { Globe, Building2, ShieldCheck } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 
 export default function LegalDharaHero() {
@@ -243,7 +244,7 @@ export default function LegalDharaHero() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <div className="flex-grow bg-[#F2C79A]">
+      <div className="flex-grow ">
         <div className="px-4 sm:px-6 md:px-12 lg:px-24 pt-3">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             {/* Left Side - Text Content */}
@@ -271,7 +272,9 @@ export default function LegalDharaHero() {
                 </span>
               </p>
 
-              <button className="self-start inline-flex items-center gap-2 sm:gap-3 bg-gray-900 text-white px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-base sm:text-lg font-semibold hover:bg-gray-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+              <Link 
+               href="/services"
+               className="self-start inline-flex items-center gap-2 sm:gap-3 bg-deep-blue text-white px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-base sm:text-lg font-semibold hover:bg-gray-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
                 <span className="flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 bg-white rounded-full">
                   <svg
                     className="w-7 h-7 sm:w-8 sm:h-8 text-gray-900"
@@ -281,8 +284,8 @@ export default function LegalDharaHero() {
                     <path d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" />
                   </svg>
                 </span>
-                REGISTER NOW
-              </button>
+                START NOW
+              </Link>
             </div>
 
             {/* Right Side - Image */}
@@ -302,7 +305,7 @@ export default function LegalDharaHero() {
       </div>
 
       {/* Bottom Black Bar with Icons */}
-      <div className="bg-black py-4">
+      <div className="bg-deep-blue py-4">
         <div className="container mx-auto px-4 sm:px-6">
           <div className="grid grid-cols-3 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 text-white">
             {/* Trademark Registration */}

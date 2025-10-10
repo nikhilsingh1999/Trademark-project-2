@@ -68,7 +68,7 @@ const WhyChooseUsSection = () => {
           {whyChooseUs.map((item, index) => (
             <div key={index} className="group relative">
               {/* Card */}
-              <div className="bg-slate-700/50 backdrop-blur-sm p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-4 hover:scale-105 border-dark-blue border-t-2 border-r-2 hover:border-[#FFC24F]/50 relative overflow-hidden h-full">
+              <div className="bg-[linear-gradient(181.75deg,hsla(0,0%,44%,0.3)-57.28%,rgba(17,39,60,0.3)97.45%)] backdrop-blur-sm p-8 rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-4 hover:scale-105 border-dark-blue border-t-2 border-r-2 hover:border-[#FFC24F]/50 relative overflow-hidden h-full">
                 {/* Background Gradient on Hover */}
                 <div
                   className={`absolute inset-0 bg- ${item.bgGradient} opacity-0 group-hover:opacity-30 transition-opacity duration-500 rounded-3xl`}
@@ -123,7 +123,7 @@ const WhyChooseUsSection = () => {
         </div>
 
         {/* Bottom Stats Section */}
-        <div className="mt-16 bg-gradient-to-r from- to-/90 rounded-3xl p-8 relative overflow-hidden shadow-2xl">
+        <div className="mt-16 bg-[linear-gradient(181.75deg,hsla(0,0%,44%,0.3)-57.28%,rgba(17,39,60,0.3)97.45%)] rounded-3xl p-8 relative overflow-hidden shadow-2xl">
           <div className="absolute inset-0 bg-gradient-to-r from-[#FFC24F]/10 to-transparent"></div>
           <div className="absolute top-0 right-0 w-32 h-32 bg-[#FFC24F]/20 rounded-full blur-2xl"></div>
 

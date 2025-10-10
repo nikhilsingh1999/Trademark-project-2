@@ -6,7 +6,7 @@ const ProfessionalSupport = () => {
     {
       heading: "Lawyers",
       subheading: "For contracts, notices, and litigation support.",
-      image: "CA.jpg"
+      image: "lawyer.jpg"
     },
     {
       heading: "Chartered Accountants(CA)",
@@ -16,7 +16,7 @@ const ProfessionalSupport = () => {
     {
       heading: "Company Secretaries(CS)",
       subheading: "For regulatory compliance and governance",
-      image: "CA.jpg"
+      image: "css.jpg"
     }
   ];
 
@@ -40,7 +40,7 @@ const ProfessionalSupport = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-200 flex flex-col justify-between hover:shadow-2xl transition-shadow duration-300"
+              className="bg-white  shadow-lg overflow-hidden border border-black flex flex-col justify-between hover:shadow-2xl transition-shadow duration-300"
             >
               {/* Card Content */}
               <div className="p-6 flex flex-col flex-grow items-center text-center gap-4">

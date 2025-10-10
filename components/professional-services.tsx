@@ -8,16 +8,16 @@ const services = [
     icon: Scale,
     title: "Talk to Lawyer",
     description: "Provide legal advice, draft contracts, handle litigation, and offer legal representation.",
-    color: "bg-yellow-400",
-    href: "/services/lawyer",
+    color: "bg-yellow-400", 
+    href: "/contact",
   },
   {
     id: 2,
     icon: Calculator,
     title: "Talk to Chartered accountant",
     description: "Provide financial auditing, taxation advice, and financial planning services.",
-    color: "bg-yellow-400",
-    href: "/services/chartered-accountant",
+    color: "bg-brand-orange",
+    href: "/contact",
   },
   {
     id: 3,
@@ -25,16 +25,16 @@ const services = [
     title: "Talk to Company secretary",
     description:
       "Advisory on corporate governance, regulatory compliance, and secretarial services for businesses and enterprises.",
-    color: "bg-yellow-400",
-    href: "/services/company-secretary",
+    color: "bg-brand-orange",
+    href: "/contact",
   },
   {
     id: 4,
     icon: Building2,
     title: "Talk to Intellectual Property Lawyer",
     description: "Assist with trademarks, copyrights, patents, and intellectual property protection and legal matters.",
-    color: "bg-yellow-400",
-    href: "/services/ip-lawyer",
+    color: "bg-brand-orange",
+    href: "/contact",
   },
 ]
 

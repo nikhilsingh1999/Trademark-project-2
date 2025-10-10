@@ -62,67 +62,69 @@ export default function WhyCustomersLoveUs() {
         {/* Main Content Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Side: Stats and Abstract Logo */}
-          <div className="relative flex items-center justify-center h-[400px] md:h-[500px] lg:h-[600px] w-full">
-            {/* Abstract Logo - Using SVG for a custom, scalable design */}
-            <div className="absolute z-10">
-              <svg
-                width="200"
-                height="200"
-                viewBox="0 0 200 200"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                className="w-32 h-32 md:w-48 md:h-48 lg:w-64 lg:h-64 animate-pulse-slow"
-              >
-                <path
-                  d="M100 0L125 50L100 100L75 50L100 0Z"
-                  fill="#FFC24F"
-                  className="origin-center transition-transform duration-500 ease-out hover:scale-110"
-                />
-                <path
-                  d="M100 100L125 150L100 200L75 150L100 100Z"
-                  fill="#1B4061"
-                  className="origin-center transition-transform duration-500 ease-out hover:scale-110"
-                />
-                <path
-                  d="M0 100L50 125L100 100L50 75L0 100Z"
-                  fill="#FFC24F"
-                  className="origin-center transition-transform duration-500 ease-out hover:scale-110"
-                />
-                <path
-                  d="M200 100L150 125L100 100L150 75L200 100Z"
-                  fill="#1B4061"
-                  className="origin-center transition-transform duration-500 ease-out hover:scale-110"
-                />
-              </svg>
-            </div>
+         <div className="relative flex items-center justify-center h-[400px] md:h-[500px] lg:h-[600px] w-full">
+  {/* Abstract Logo */}
+  <div className="absolute z-10">
+    <svg
+      width="200"
+      height="200"
+      viewBox="0 0 200 200"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className="w-32 h-32 md:w-48 md:h-48 lg:w-64 lg:h-64 animate-pulse-slow"
+    >
+      <path
+        d="M100 0L125 50L100 100L75 50L100 0Z"
+        fill="#FFC24F"
+        className="origin-center transition-transform duration-500 ease-out hover:scale-110"
+      />
+      <path
+        d="M100 100L125 150L100 200L75 150L100 100Z"
+        fill="#1B4061"
+        className="origin-center transition-transform duration-500 ease-out hover:scale-110"
+      />
+      <path
+        d="M0 100L50 125L100 100L50 75L0 100Z"
+        fill="#FFC24F"
+        className="origin-center transition-transform duration-500 ease-out hover:scale-110"
+      />
+      <path
+        d="M200 100L150 125L100 100L150 75L200 100Z"
+        fill="#1B4061"
+        className="origin-center transition-transform duration-500 ease-out hover:scale-110"
+      />
+    </svg>
+  </div>
 
-            {/* Circular Dashed Path (Conceptual) */}
-            <div className="absolute inset-0 flex items-center justify-center">
-              <div className="w-64 h-64 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px] rounded-full border-2 border-dashed border-r-0 border-b-0 border-slate-300 animate-spin-slow"></div>
-            </div>
+  {/* Circular Dashed Path */}
+  <div className="absolute inset-0 flex items-center justify-center">
+    <div className="w-64 h-64 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px] rounded-full border-2 border-dashed border-r-0 border-b-0 border-slate-300 animate-spin-slow"></div>
+  </div>
 
-            {/* Stats positioned around the circle */}
-            {stats.map((stat, index) => (
-              <div
-                key={index}
-                className={`absolute bg-white/90 backdrop-blur-sm rounded-xl p-4 text-center shadow-lg border border-white/50 hover:shadow-xl hover:scale-105 transition-all duration-300 z-20
-                ${
-                  index === 0
-                    ? "top-[10%] left-[20%] md:top-[15%] md:left-[20%] lg:top-[10%] lg:left-[20%]"
-                    : index === 1
-                      ? "top-[10%] right-[20%] md:top-[15%] md:right-[20%] lg:top-[10%] lg:right-[20%]"
-                      : index === 2
-                        ? "bottom-[10%] left-[20%] md:bottom-[15%] md:left-[20%] lg:bottom-[10%] lg:left-[20%]"
-                        : "bottom-[10%] right-[20%] md:bottom-[15%] md:right-[20%] lg:bottom-[10%] lg:right-[20%]"
-                }
-                transform -translate-x-1/2 -translate-y-1/2
-                `}
-              >
-                <div className="text-2xl md:text-3xl font-bold text-[#1B4061] mb-1">{stat.value}</div>
-                <div className="text-slate-600 text-sm md:text-base">{stat.label}</div>
-              </div>
-            ))}
-          </div>
+  {/* Stats positioned at corners */}
+  {stats.map((stat, index) => (
+    <div
+      key={index}
+      className={`absolute bg-white/90 backdrop-blur-sm rounded-xl p-4 text-center shadow-lg border border-white/50 hover:shadow-xl hover:scale-105 transition-all duration-300 z-20
+        ${
+          index === 0
+            ? "top-0 left-1/2 -translate-x-1/2 -translate-y-1/2"           // Top center
+            : index === 1
+            ? "right-0 top-1/2 translate-x-1/2 -translate-y-1/2"           // Right center
+            : index === 2
+            ? "bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2"         // Bottom center
+            : "left-0 top-1/2 -translate-x-1/2 -translate-y-1/2"          // Left center
+        }
+      `}
+    >
+      <div className="text-2xl md:text-3xl font-bold text-[#1B4061] mb-1">
+        {stat.value}
+      </div>
+      <div className="text-slate-600 text-sm md:text-base">{stat.label}</div>
+    </div>
+  ))}
+</div>
+
 
           {/* Right Side: Benefits List */}
           <div className="space-y-8 lg:pl-12">

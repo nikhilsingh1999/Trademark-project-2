@@ -246,7 +246,7 @@ const ServicesSection = () => {
           {filteredServices.map((service, index) => (
             <Card
               key={index}
-              className="group relative overflow-hidden border-0 shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 hover:scale-105 bg-white/90 rounded-3xl backdrop-blur-sm"
+              className="group relative overflow-hidden border border-black shadow-xl hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 hover:scale-105 bg-white/90  backdrop-blur-sm"
             >
               {/* Gradient Background */}
               <div className="absolute inset-0 bg-gradient-to-br from-deep-blue/5 to-[#FFC24F]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>

@@ -22,7 +22,7 @@ export default function TrademarkFilingSection() {
         {/* Main Content */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
           {/* Left - Benefits */}
-          <div className="bg-slate-700/50 rounded-2xl p-6 sm:p-8 border-dark-blue border-t-2 border-r-2">
+          <div className="bg-[linear-gradient(181.75deg,hsla(0,0%,44%,0.3)-57.28%,rgba(17,39,60,0.3)97.45%)] rounded-2xl p-6 sm:p-8 border-dark-blue border-t-2 border-r-2">
             <div className="space-y-6">
               {[
                 { icon: IndianRupee, text: "Affordable" },
@@ -41,7 +41,7 @@ export default function TrademarkFilingSection() {
           </div>
 
           {/* Right - Certifications */}
-          <div className="bg-slate-700/50 rounded-2xl p-6 sm:p-8 border-dark-blue border-t-2 border-r-2">
+          <div className="bg-[linear-gradient(181.75deg,hsla(0,0%,44%,0.3)-57.28%,rgba(17,39,60,0.3)97.45%)] rounded-2xl p-6 sm:p-8 border-dark-blue border-t-2 border-r-2">
             <h3 className="text-2xl sm:text-3xl font-bold mb-8 leading-tight">
               Obtain Authorization from
               <br />
@@ -74,15 +74,25 @@ export default function TrademarkFilingSection() {
         </div>
 
         {/* Trusted Partners */}
-        <div className="bg-slate-700/50 rounded-2xl p-6 sm:p-8 border border-slate-600">
-          <h3 className="text-2xl sm:text-3xl font-bold text-center mb-8">
+        <div className="bg-[linear-gradient(181.75deg,hsla(0,0%,44%,0.3)-57.28%,rgba(17,39,60,0.3)97.45%)] rounded-2xl  sm:p-8 border-dark-blue border-t-2 border-r-2">
+          <h3 className="text-2xl sm:text-3xl font-bold text-center ">
             Our Trusted Partners
           </h3>
 
-          <div className="w-full max-w-[600px] overflow-hidden mx-auto py-6">
-            <div className="flex animate-scroll whitespace-nowrap gap-12">
+          <div className=" overflow-hidden  py-2">
+            <div className="flex animate-scroll  ">
               {[...Array(2)].map((_, i) => (
                 <div key={i} className="flex gap-12">
+                  <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
+                  <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
+                  <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
+                  <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
+                  
+                  <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
+                  <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
+                  <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
+                  <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
+                  
                   <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
                   <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
                   <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />

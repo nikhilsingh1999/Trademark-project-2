@@ -190,7 +190,7 @@ const Footer = () => {
           <div className="lg:col-span-1 order-last lg:order-none">
             <div className="flex items-center space-x-2 mb-4 justify-center">
               <Scale className="h-8 w-8 text-brand-orange" />
-              <span className="text-xl font-bold ">Trademark Filing</span>
+              <span className="text-xl font-bold ">Legal Dhara</span>
             </div>
             <p className="text-gray-300 text-sm mb-4 text-center">
               Safe Ledger Private Limited
@@ -268,7 +268,7 @@ const Footer = () => {
             </p>
           </div>
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <div className="text-gray-300 text-sm">© 2024 Trademark Filing. All rights reserved.</div>
+            <div className="text-gray-300 text-sm">© 2024 Legal Dhara. All rights reserved.</div>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <Link href="/terms" className="text-gray-300 hover:text-white text-sm transition-colors">
                 Terms of Service

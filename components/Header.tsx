@@ -122,7 +122,7 @@ const Header = () => {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
             <Scale className="h-6 w-6 lg:h-8 lg:w-8 text-brand-orange" />
-            <span className="text-lg lg:text-xl font-bold text-white">Trademark Filing</span>
+            <span className="text-lg lg:text-xl font-bold text-white">Legal Dhara</span>
           </Link>
 
           {/* Desktop Navigation */}

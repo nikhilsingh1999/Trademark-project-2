@@ -304,16 +304,16 @@ export default function ContactPage() {
       </section>
 
         {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-r from-deep-blue to-blue-800">
+      <section className="py-16 bg-deep-blue">
         <div className="container mx-auto px-4 md:px-6 lg:px-8">
           <div className="text-center text-white">
             <h2 className="text-4xl font-bold font-poppins mb-4">Ready to Get Started?</h2>
             <p className="text-xl mb-8">Schedule a free consultation with our experts today</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-brand-orange hover:bg-orange-600 text-white px-8 py-4 text-lg">
+              <Button size="lg" className="bg-brand-orange hover:bg-orange-600 text-black px-8 py-4 text-lg">
                 Book Free Consultation
               </Button>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-deep-blue px-8 py-4 text-lg">
+              <Button size="lg" variant="outline" className="border-white text-black hover:bg-grey hover:text-deep-blue px-8 py-4 text-lg">
                 Call Now: +91 98765 43210
               </Button>
             </div>
