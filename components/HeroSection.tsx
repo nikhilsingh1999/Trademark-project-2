@@ -209,37 +209,38 @@ import { Globe, Building2, ShieldCheck } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
-
 export default function LegalDharaHero() {
-  const words = ["Registration", "Taxation", "Copyrights", "Registration"];
+  const words = ["Registration", "Taxation", "Copyrights", "Licensing"];
   const [currentWordIndex, setCurrentWordIndex] = useState(0);
   const [displayedText, setDisplayedText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
-  const [speed, setSpeed] = useState(150); // typing speed
+  const [speed, setSpeed] = useState(120); // default typing speed
 
   useEffect(() => {
-    const handleTyping = () => {
-      const currentWord = words[currentWordIndex];
+    const currentWord = words[currentWordIndex];
 
+    const type = () => {
       if (!isDeleting) {
-        // typing
-        setDisplayedText(currentWord.slice(0, displayedText.length + 1));
-        if (displayedText.length + 1 === currentWord.length) {
-          setTimeout(() => setIsDeleting(true), 1000); // pause at end
+        // Typing forward
+        setDisplayedText((prev) => currentWord.substring(0, prev.length + 1));
+        setSpeed(120);
+        if (displayedText === currentWord) {
+          setTimeout(() => setIsDeleting(true), 1000); // wait 1s before deleting
         }
       } else {
-        // deleting
-        setDisplayedText(currentWord.slice(0, displayedText.length - 1));
-        if (displayedText.length === 0) {
+        // Deleting backward
+        setDisplayedText((prev) => currentWord.substring(0, prev.length - 1));
+        setSpeed(60);
+        if (displayedText === "") {
           setIsDeleting(false);
-          setCurrentWordIndex((prev) => (prev + 1) % words.length); // next word
+          setCurrentWordIndex((prev) => (prev + 1) % words.length);
         }
       }
     };
 
-    const timer = setTimeout(handleTyping, speed);
+    const timer = setTimeout(type, speed);
     return () => clearTimeout(timer);
-  }, [displayedText, isDeleting, currentWordIndex, speed]);
+  }, [displayedText, isDeleting, currentWordIndex, speed, words]);
 
   return (
     <div className="flex flex-col">
@@ -256,7 +257,7 @@ export default function LegalDharaHero() {
                 <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-gray-900 leading-tight">
                   All Legal Services
                   <br />
-                  <span className="text-gray-800 inline-block w-[12ch]">
+                  <span className="text-gray-800 inline-block w-[14ch]">
                     {displayedText}
                     <span className="animate-blink">|</span>
                   </span>
@@ -272,9 +273,10 @@ export default function LegalDharaHero() {
                 </span>
               </p>
 
-              <Link 
-               href="/services"
-               className="self-start inline-flex items-center gap-2 sm:gap-3 bg-deep-blue text-white px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-base sm:text-lg font-semibold hover:bg-gray-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+              <Link
+                href="/services"
+                className="self-start inline-flex items-center gap-2 sm:gap-3 bg-deep-blue text-white px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-base sm:text-lg font-semibold hover:bg-gray-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+              >
                 <span className="flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 bg-white rounded-full">
                   <svg
                     className="w-7 h-7 sm:w-8 sm:h-8 text-gray-900"
@@ -315,7 +317,9 @@ export default function LegalDharaHero() {
                 <h3 className="text-base sm:text-lg font-bold">
                   Trademark Registration
                 </h3>
-                <p className="text-xs sm:text-sm text-gray-300">File & Protect</p>
+                <p className="text-xs sm:text-sm text-gray-300">
+                  File & Protect
+                </p>
               </div>
             </div>
 
@@ -326,7 +330,9 @@ export default function LegalDharaHero() {
                 <h3 className="text-base sm:text-lg font-bold">
                   International Trademark
                 </h3>
-                <p className="text-xs sm:text-sm text-gray-300">Global Coverage</p>
+                <p className="text-xs sm:text-sm text-gray-300">
+                  Global Coverage
+                </p>
               </div>
             </div>
 
@@ -337,7 +343,9 @@ export default function LegalDharaHero() {
                 <h3 className="text-base sm:text-lg font-bold">
                   Company Incorporation
                 </h3>
-                <p className="text-xs sm:text-sm text-gray-300">Quick & Secure</p>
+                <p className="text-xs sm:text-sm text-gray-300">
+                  Quick & Secure
+                </p>
               </div>
             </div>
           </div>
@@ -346,3 +354,4 @@ export default function LegalDharaHero() {
     </div>
   );
 }
+
