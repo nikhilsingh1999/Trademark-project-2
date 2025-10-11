@@ -68,7 +68,7 @@ export default function LogoDesign() {
                 className="border-2 border-white text-white hover:bg-white hover:text-deep-blue font-bold px-12 py-6 rounded-2xl text-xl bg-transparent"
               >
                 <Phone className="mr-3 h-6 w-6" />
-                1800-123-4567
+                94244-40004
               </Button>
             </div>
             <div className="flex items-center justify-center gap-8 text-blue-100 pt-8">

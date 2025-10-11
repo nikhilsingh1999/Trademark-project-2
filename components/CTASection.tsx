@@ -52,7 +52,7 @@ const CTASection = () => {
           <div className="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-8 text-white mt-12 pt-8 border-t border-white/10">
             <div className="flex items-center space-x-3">
               <Phone className="h-6 w-6 text-[#FFC24F]" />
-              <span className="text-xl font-semibold">+91 98765 43210</span>
+              <span className="text-xl font-semibold">+91 9424440004</span>
             </div>
             <div className="hidden sm:block w-px h-8 bg-white/30"></div>
             <div className="flex items-center space-x-3">

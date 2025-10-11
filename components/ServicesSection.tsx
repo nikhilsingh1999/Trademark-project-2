@@ -182,15 +182,8 @@ const ServicesSection = () => {
   return (
     <section className="py-20 bg-gradient-to-br from-slate-50 via-white to-blue-50/30 relative overflow-hidden">
       {/* Background Elements */}
-      <div className="absolute inset-0 bg-grid-slate-100/50 [mask-image:linear-gradient(0deg,white,rgba(255,255,255,0.6))] -z-10"></div>
-      <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-[#FFC24F]/20 to-deep-blue/10 rounded-full blur-3xl opacity-60 -z-10"></div>
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-br from-deep-blue/20 to-[#FFC24F]/10 rounded-full blur-3xl opacity-60 -z-10"></div>
-
-      {/* Floating Elements */}
-      <div className="absolute top-20 left-10 w-4 h-4 bg-[#FFC24F] rounded-full animate-pulse opacity-60"></div>
-      <div className="absolute top-40 right-20 w-6 h-6 bg-deep-blue rounded-full animate-bounce opacity-40"></div>
-      <div className="absolute bottom-40 left-20 w-3 h-3 bg-[#FFC24F] rounded-full animate-ping opacity-50"></div>
-
+     
+      
       <div className=" px-4 md:px-8 lg:px-28">
         {/* Header */}
         <div className="text-center mb-16">

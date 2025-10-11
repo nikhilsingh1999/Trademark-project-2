@@ -28,7 +28,7 @@ export default function ContactPage() {
     {
       icon: <Phone className="h-6 w-6 text-brand-orange" />,
       title: "Phone",
-      details: ["+91 98765 43210", "+91 80123 45678"],
+      details: ["+91 9424440004", "+91 80123 45678"],
       description: "Call us for immediate assistance"
     },
     {
@@ -40,7 +40,7 @@ export default function ContactPage() {
     {
       icon: <MapPin className="h-6 w-6 text-brand-orange" />,
       title: "Office Address",
-      details: ["123 Business District", "Mumbai, Maharashtra 400001"],
+      details: ["7th Floor, Rajani Bhawan, OPPOSITE Hight court"," Mahtma Gandhi Road, ", "Indore, Madhya Pradesh"],
       description: "Visit our office for in-person consultation"
     },
     {
@@ -53,10 +53,10 @@ export default function ContactPage() {
 
   const offices = [
     {
-      city: "Mumbai",
-      address: "123 Business District, Andheri East, Mumbai - 400001",
-      phone: "+91 98765 43210",
-      email: "mumbai@trademarkfiling.in"
+      city: "Indore",
+      address: "7th Floor, Rajani Bhawan,OPPOSITE Hight court,Mahtma Gandhi Road,Indore, Madhya Pradesh",
+      phone: "+91 9424440004",
+      email: "info@trademarkfiling.in"
     },
     {
       city: "Delhi",
@@ -248,7 +248,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-xl font-bold text-green-800">WhatsApp Support</h3>
-                  <p className="text-green-700 font-medium text-lg">+91 98765 43210</p>
+                  <p className="text-green-700 font-medium text-lg">+91 94244 40004</p>
                   <p className="text-green-600">Get instant responses on WhatsApp</p>
                 </div>
               </div>
@@ -314,7 +314,7 @@ export default function ContactPage() {
                 Book Free Consultation
               </Button>
               <Button size="lg" variant="outline" className="border-white text-black hover:bg-grey hover:text-deep-blue px-8 py-4 text-lg">
-                Call Now: +91 98765 43210
+                Call Now: +91 9424440004
               </Button>
             </div>
           </div>

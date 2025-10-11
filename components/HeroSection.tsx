@@ -266,29 +266,35 @@ export default function LegalDharaHero() {
         )}
       </React.Fragment>
     ))}
-    <span className="animate-blink">|</span>
-  </span>
-</h1>
-
-              </div>
-<p className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-800 font-serif leading-snug">
-  <span className="whitespace-nowrap">
-    India’s First Legal Platform with{" "}
-    <span className="text-brand-orange font-bold font-sans px-2 py-1 relative inline-block 
-      bg-deep-blue rounded-xl
-      transform rotate-3 hover:rotate-0 
-      animate-pulse-slow shadow-lg">
-      ₹0 Service Charge
+      <span className="animate-blink">|</span>
     </span>
+  </h1>
+</div>
+<p className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-800 font-serif leading-snug">
+  <span className="whitespace-normal">
+    India’s First Legal Platform with{" "}
+    
+    <span className="text-brand-orange font-bold font-sans px-2 py-1 relative 
+  lg:inline-block hidden
+  bg-deep-blue rounded-xl transform rotate-3 hover:rotate-0 
+  shadow-lg animate-shake-blink">
+  ₹0 Service Charge.
+</span>
+
+{/* Mobile/Tablet version */}
+<span className="inline-block lg:hidden text-brand-orange font-bold font-sans px-2 py-1 relative 
+  bg-deep-blue rounded-xl transform rotate-3 hover:rotate-0 shadow-lg mt-1
+  animate-shake-blink">
+  ₹0 Service Charge. 
+</span>
+
+
   </span>
+
   <span className="block text-lg sm:text-xl md:text-2xl lg:text-3xl font-medium mt-2">
     Get expert support from start to finish — fast, reliable, and hassle-free.
   </span>
 </p>
-
-
-
-
 
               <Link
                 href="/services"

@@ -41,6 +41,17 @@
   animation: infinite-scroll 25s linear infinite;
 }
 
+@keyframes shake-blink {
+  0%, 100% { transform: rotate(1deg); opacity: 1; }
+  25% { transform: rotate(-1deg); opacity: 0.8; }
+  50% { transform: rotate(1deg); opacity: 1; }
+  75% { transform: rotate(-1deg); opacity: 0.9; }
+}
+
+.animate-shake-blink {
+  animation: shake-blink 1s ease-in-out infinite;
+}
+
 
 
 @layer base {
