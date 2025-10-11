@@ -114,7 +114,7 @@ const Header = () => {
   return (
     <header
       className="sticky top-0 z-50 w-full bg-deep-blue shadow-lg"
-      style={{ boxShadow: "0 4px 10px rgba(255, 255, 255, 0.3)" }}
+      style={{ boxShadow: "0 4px 10px rgba(0, 0, 0, 0.8)" }}
     >
       {/* Main navigation */}
       <nav className="mx-auto px-4 py-3 lg:py-4 lg:px-28">

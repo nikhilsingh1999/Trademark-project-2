@@ -31,10 +31,10 @@ export default function Contactform() {
     {/* Left Side - Image */}
     <div className="flex justify-center lg:justify-center">
       <div className="relative w-full max-w-sm sm:max-w-md md:max-w-lg">
-          <div className="absolute inset-0 rounded-full bg-yellow-100/50 blur-3xl"></div>
+          {/* <div className="absolute inset-0 rounded-full bg-yellow-100/50 blur-3xl"></div> */}
           <div className="relative aspect-square w-full">
             <Image
-              src="/csp-bg.png"
+              src="/csp.jpg"
               alt="Professional business consultant illustration"
               fill
               className="object-contain"

@@ -313,7 +313,7 @@ export default function HowItWorksSection() {
         </div>
 
         {/* Traditional vs Our Way Comparison - Moved to Bottom */}
-            <div className="w-full bg-gradient-to-br from-slate-50 via-white to-blue-50 py-12 sm:py-16 lg:py-20">
+            <div className="w-full bg-white py-12 sm:py-16 lg:py-20">
       <div className="  lg:px-8">
         {/* Header */}
         <div className="text-center mb-10 sm:mb-14">

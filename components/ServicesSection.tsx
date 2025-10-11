@@ -180,7 +180,7 @@ const ServicesSection = () => {
   const filteredServices = getFilteredServices()
 
   return (
-    <section className="py-20 bg-gradient-to-br from-slate-50 via-white to-blue-50/30 relative overflow-hidden">
+    <section className="py-20 bg-white relative overflow-hidden">
       {/* Background Elements */}
      
       

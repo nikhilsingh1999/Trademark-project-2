@@ -1,4 +1,5 @@
 import { IndianRupee, LayoutDashboard, Headphones, Users, Sparkles } from "lucide-react"
+import Image from "next/image"
 
 export default function WhyCustomersLoveUs() {
   const stats = [
@@ -38,11 +39,11 @@ export default function WhyCustomersLoveUs() {
   ]
 
   return (
-    <section className="py-12 md:py-16 lg:py-20 bg-gradient-to-br from-slate-50 via-white to-blue-50/30 relative overflow-hidden">
+    <section className="py-12 md:py-16 lg:py-20 bg-[#F4F4F4] relative overflow-hidden">
       {/* Background Elements */}
-      <div className="absolute inset-0 bg-grid-slate-100/50 [mask-image:linear-gradient(0deg,white,rgba(255,255,255,0.6))] -z-10"></div>
+      {/* <div className="absolute inset-0 bg-grid-slate-100/50 [mask-image:linear-gradient(0deg,white,rgba(255,255,255,0.6))] -z-10"></div>
       <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-[#FFC24F]/10 to-[#1B4061]/5 rounded-full blur-3xl opacity-60 -z-10"></div>
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-br from-[#1B4061]/10 to-[#FFC24F]/5 rounded-full blur-3xl opacity-60 -z-10"></div>
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-br from-[#1B4061]/10 to-[#FFC24F]/5 rounded-full blur-3xl opacity-60 -z-10"></div> */}
 
       <div className="container mx-auto px-4 md:px-6 lg:px-24">
         {/* Header */}
@@ -64,7 +65,7 @@ export default function WhyCustomersLoveUs() {
           {/* Left Side: Stats and Abstract Logo */}
          <div className="relative flex items-center justify-center h-[400px] md:h-[500px] lg:h-[600px] w-full">
   {/* Abstract Logo */}
-  <div className="absolute z-10">
+  {/* <div className="absolute z-10">
     <svg
       width="200"
       height="200"
@@ -94,15 +95,25 @@ export default function WhyCustomersLoveUs() {
         className="origin-center transition-transform duration-500 ease-out hover:scale-110"
       />
     </svg>
-  </div>
+  </div> */}
+  <div className=" relative">
+  <Image
+    width={600}
+    height={600}
+    src="/servc.jpg"   // Path to your image in /public folder
+    alt="Description of image"
+            // makes the image fill the parent div
+    className="object-cover" // keeps aspect ratio and covers the div
+  />
+</div>
 
   {/* Circular Dashed Path */}
-  <div className="absolute inset-0 flex items-center justify-center">
+  {/* <div className="absolute inset-0 flex items-center justify-center">
     <div className="w-56 h-56 sm:w-64 sm:h-64 md:w-96 md:h-96 lg:w-[450px] lg:h-[450px] rounded-full border-2 border-dashed border-r-0 border-b-0 border-slate-300 animate-spin-slow"></div>
-  </div>
+  </div> */}
 
   {/* Stats positioned at 4 corners */}
-  {stats.map((stat, index) => (
+  {/* {stats.map((stat, index) => (
     <div
       key={index}
       className={`absolute bg-white/90 backdrop-blur-sm rounded-xl px-3 py-2 sm:px-4 sm:py-3 text-center shadow-lg border border-white/50 hover:shadow-xl hover:scale-105 transition-all duration-300 z-20
@@ -122,8 +133,9 @@ export default function WhyCustomersLoveUs() {
       </div>
       <div className="text-slate-600 text-xs sm:text-sm md:text-base">{stat.label}</div>
     </div>
-  ))}
-</div>
+  ))} */}
+           
+           </div>
 
 
 
