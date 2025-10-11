@@ -68,18 +68,17 @@ const TestimonialsSection = () => {
       {/* Background decoration */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-orange-100 rounded-full blur-3xl opacity-30 -z-10"></div>
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-100 rounded-full blur-3xl opacity-30 -z-10"></div>
-      
+        
       <div className="container mx-auto px-4 md:px-6 lg:px-8">
+         <div className="text-center mb-12">
+          <h2 className="text-4xl md:text-5xl font-poppins font-bold text-deep-blue  mb-6 leading-tight">
+            What Our Clients  Have to Say
+          </h2>
+        </div>
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left side - Text content */}
           <div className="space-y-6">
-            <div>
-              <h2 className="text-4xl md:text-5xl font-bold mb-4">
-                <span className="text-gray-800">What Our Clients</span>
-                <br />
-                <span className="text-gray-800">Have To Say</span>
-              </h2>
-            </div>
+       
 
             <div className="space-y-4">
               <p className="text-2xl md:text-3xl">
