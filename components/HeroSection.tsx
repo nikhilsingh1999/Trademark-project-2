@@ -204,13 +204,13 @@
 
 "use client";
 
-import { useEffect, useState } from "react";
+import React,{ useEffect, useState } from "react";
 import { Globe, Building2, ShieldCheck } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
 export default function LegalDharaHero() {
-  const words = ["Registration", "Taxation", "Copyrights", "Licensing"];
+  const words = ["Registration at ₹0", "Taxation at ₹0", "Copyrights at ₹0", "Licensing at ₹0"];
   const [currentWordIndex, setCurrentWordIndex] = useState(0);
   const [displayedText, setDisplayedText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
@@ -252,23 +252,35 @@ export default function LegalDharaHero() {
             <div className="space-y-4 sm:space-y-6 text-left flex flex-col">
               <div className="space-y-2">
                 <p className="text-base sm:text-lg md:text-xl font-medium text-gray-800">
-                  Legal <span className="text-brand-orange"> Dhara </span> — Simplifying Legal Solutions for You.
+                  <span className="font-bold">Legal </span>  <span className="text-brand-orange font-bold"> Dhara </span> — Simplifying Legal Solutions for You.
                 </p>
-                <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-gray-900 leading-tight">
-                  All Legal Services
-                  <br />
-                  <span className="text-gray-800 inline-block w-[14ch]">
-                    {displayedText}
-                    <span className="animate-blink">|</span>
-                  </span>
-                </h1>
-              </div>
-
-           <p className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-800 leading-snug">
-  India’s First Legal Platform with
-  <span className="text-brand-orange font-bold"> ₹0 </span>
-  Service Charge
+                <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-gray-900 leading-snug">
+  All Legal Services
   <br />
+  <span className="inline-block w-[14ch]">
+    {displayedText.split("₹0").map((part, i, arr) => (
+      <React.Fragment key={i}>
+        {part}
+        {i < arr.length - 1 && (
+          <span className="text-brand-orange font-bold ">₹0</span>
+        )}
+      </React.Fragment>
+    ))}
+    <span className="animate-blink">|</span>
+  </span>
+</h1>
+
+              </div>
+<p className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-800 font-serif leading-snug">
+  <span className="whitespace-nowrap">
+    India’s First Legal Platform with{" "}
+    <span className="text-brand-orange font-bold font-sans px-2 py-1 relative inline-block 
+      bg-deep-blue rounded-xl
+      transform rotate-3 hover:rotate-0 
+      animate-pulse-slow shadow-lg">
+      ₹0 Service Charge
+    </span>
+  </span>
   <span className="block text-lg sm:text-xl md:text-2xl lg:text-3xl font-medium mt-2">
     Get expert support from start to finish — fast, reliable, and hassle-free.
   </span>
@@ -276,9 +288,11 @@ export default function LegalDharaHero() {
 
 
 
+
+
               <Link
                 href="/services"
-                className="self-start inline-flex items-center gap-2 sm:gap-3 bg-deep-blue text-white px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-base sm:text-lg font-semibold hover:bg-gray-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
+                className="self-start inline-flex items-center gap-2 sm:gap-3 bg-deep-blue text-white hover:text-brand-orange px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-base sm:text-lg font-semibold hover:bg-gray-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
               >
                 <span className="flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 bg-white rounded-full">
                   <svg

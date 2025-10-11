@@ -160,7 +160,7 @@ const Footer = () => {
                           {serviceIcons[service.name]}
                           <Link
                             href={service.href}
-                            className="text-gray-300 hover:text-white transition-colors text-sm"
+                            className="text-gray-300 hover:text-brand-orange transition-colors text-sm"
                           >
                             {service.name}
                           </Link>
@@ -221,17 +221,17 @@ const Footer = () => {
             <div className="mb-8">
               <ul className="space-y-2 text-center">
                 <li>
-                  <Link href="/about" className="text-gray-300 hover:text-white transition-colors text-sm">
+                  <Link href="/about" className="text-gray-300 hover:text-brand-orange transition-colors text-sm">
                     About Us
                   </Link>
                 </li>
                 <li>
-                  <Link href="/blog" className="text-gray-300 hover:text-white transition-colors text-sm">
+                  <Link href="/blog" className="text-gray-300 hover:text-brand-orange transition-colors text-sm">
                     Blog
                   </Link>
                 </li>
                 <li>
-                  <Link href="/guides" className="text-gray-300 hover:text-white transition-colors text-sm">
+                  <Link href="/guides" className="text-gray-300 hover:text-brand-orange transition-colors text-sm">
                     Guides
                   </Link>
                 </li>
@@ -241,7 +241,7 @@ const Footer = () => {
             {/* Have Questions? Contact Us */}
             <div>
               <h4 className="text-brand-orange text-sm font-semibold mb-2 text-center">Have questions?</h4>
-              <Link href="/contact" className="text-gray-300 hover:text-white transition-colors text-sm flex justify-center">
+              <Link href="/contact" className="text-gray-300 hover:text-brand-orange transition-colors text-sm flex justify-center">
                 Contact Us
               </Link>
             </div>
@@ -270,13 +270,13 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-gray-300 text-sm">© 2025 Legal Dhara. All rights reserved.</div>
             <div className="flex space-x-6 mt-4 md:mt-0">
-              <Link href="/terms" className="text-gray-300 hover:text-white text-sm transition-colors">
+              <Link href="/terms" className="text-gray-300 hover:text-brand-orange text-sm transition-colors">
                 Terms of Service
               </Link>
-              <Link href="/privacy" className="text-gray-300 hover:text-white text-sm transition-colors">
+              <Link href="/privacy" className="text-gray-300 hover:text-brand-orange text-sm transition-colors">
                 Privacy Policy
               </Link>
-              <Link href="/refund" className="text-gray-300 hover:text-white text-sm transition-colors">
+              <Link href="/refund" className="text-gray-300 hover:text-brand-orange text-sm transition-colors">
                 Refund Policy
               </Link>
             </div>

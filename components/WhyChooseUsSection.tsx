@@ -50,14 +50,8 @@ const WhyChooseUsSection = () => {
 
   return (
     <section className="py-20 bg-deep-blue relative overflow-hidden">
-      {/* Background Elements */}
-      <div className="absolute inset-0 bg-grid-slate-100/50 [mask-image:linear-gradient(0deg,white,rgba(255,255,255,0.6))] -z-10"></div>
-      <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-to-br from-[#FFC24F]/10 to-/5 rounded-full blur-3xl opacity-60 -z-10"></div>
-      <div className="absolute bottom-0 left-0 w-96 h-96 bg-gradient-to-br from-/10 to-[#FFC24F]/5 rounded-full blur-3xl opacity-60 -z-10"></div>
-
-      {/* Floating Elements */}
      
-      <div className="container mx-auto px-4 md:px-6 lg:px-28">
+      <div className=" px-4 md:px-6 lg:px-28">
      
 
         {/* Cards Grid */}
@@ -112,7 +106,7 @@ const WhyChooseUsSection = () => {
               </div>
 
               {/* Floating Number Badge */}
-              <div className="absolute -top-3 -left-3 w-8 h-8 bg-slate-700/50 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300 z-20">
+              <div className="absolute -top-3 -left-3 w-8 h-8 bg-brand-orange/40 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300 z-20">
                 <span className="text-white font-bold text-sm">{index + 1}</span>
               </div>
             </div>
@@ -132,17 +126,18 @@ const WhyChooseUsSection = () => {
                 { number: 99.9, label: "Success Rate"  , suffix : "%"},
                 { number: 5, label: "Years Experience" , suffix : "+"},
               ].map((stat, index) => (
-  <div key={index} className="group text-center">
-    <div className="text-4xl font-bold text-[#FFC24F] mb-2 group-hover:scale-110 transition-transform duration-300">
-      <StatCounter
-        endValue={stat.number}
-        duration={600}       // adjust speed
-        increment={stat.number > 100 ? 10 : 1}  // faster for big numbers
-        suffix={stat.suffix || ""}
-      />
-    </div>
-    <div className="text-white/80 text-sm font-medium">{stat.label}</div>
+<div key={index} className="group text-center">
+  <div className="text-4xl font-bold text-[#FFC24F] mb-2 group-hover:scale-110 transition-transform duration-300">
+    <StatCounter
+      endValue={stat.number}
+      duration={1500}
+      increment={stat.number > 100 ? 10 : 1}
+      suffix={stat.suffix || ""}
+    />
   </div>
+  <div className="text-white/80 text-sm font-medium">{stat.label}</div>
+</div>
+
 ))}
             </div>
           </div>

@@ -6,8 +6,8 @@ import Image from "next/image";
 
 export default function TrademarkFilingSection() {
   return (
-    <section className="bg-deep-blue text-white py-16 px-4">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="bg-deep-blue text-white py-16 ">
+      <div className=" px-4 sm:px-6 lg:px-24">
         {/* Header */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-6">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight">
@@ -74,23 +74,38 @@ export default function TrademarkFilingSection() {
         </div>
 
         {/* Trusted Partners */}
-       <div className="bg-[linear-gradient(181.75deg,hsla(0,0%,44%,0.3)-57.28%,rgba(17,39,60,0.3)97.45%)] rounded-2xl sm:p-8 border-dark-blue border-t-2 border-r-2">
+  <div className="bg-[linear-gradient(181.75deg,hsla(0,0%,44%,0.3)-57.28%,rgba(17,39,60,0.3)97.45%)] rounded-2xl sm:p-8 border-dark-blue border-t-2 border-r-2">
   <h3 className="text-2xl sm:text-3xl font-bold text-center ">
     Our Trusted Partners
   </h3>
 
-  <div className="overflow-hidden py-2">
-    <div className="flex animate-scroll justify-end">
-      {[...Array(2)].map((_, i) => (
-        <div key={i} className="flex gap-12">
-          <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
-          <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
-          <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
-          <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
-        </div>
-      ))}
-    </div>
+<div className="overflow-hidden py-2">
+  <div className="flex w-max animate-infinite-scroll">
+    {/* Duplicate your icons twice for seamless loop */}
+    {[...Array(2)].map((_, i) => (
+      <div key={i} className="flex gap-12">
+        <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
+           <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
+        <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
+        {/* Add the rest of your icons here */}
+      </div>
+    ))}
   </div>
+</div>
+
 </div>
 
       </div>

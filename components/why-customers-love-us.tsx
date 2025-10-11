@@ -134,7 +134,7 @@ export default function WhyCustomersLoveUs() {
                 key={index}
                 className="flex items-start gap-6 bg-white/90 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-white/50 hover:shadow-xl hover:scale-[1.01] transition-all duration-300"
               >
-                <div className="flex-shrink-0 p-4 rounded-full bg-gradient-to-br from-[#FFC24F] to-[#FFC24F]/90 text-[#1B4061] shadow-md group-hover:scale-110 transition-transform duration-300">
+                <div className="flex-shrink-0 p-4 rounded-full bg-brand-orange text-[#1B4061] shadow-md group-hover:scale-110 transition-transform duration-300">
                   {benefit.icon}
                 </div>
                 <div>

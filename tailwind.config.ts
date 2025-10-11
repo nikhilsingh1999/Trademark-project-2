@@ -11,7 +11,8 @@ const config: Config = {
     extend: {
       colors: {
         'deep-blue': '#071B34',
-        'brand-orange': '#F2C79A',
+        'brand-orange': '#EAB308',
+        'brand-orange2': '#F2C79A',
         'light-orange': '#FFF4F0',
         'rang': '#fffefc',
         'dark-blue': '#3c84d2',

@@ -15,32 +15,17 @@ export default function Home() {
 
   return (
     <div className="space-y-0 lg:px-0 ">
-      {/* Hero Section */}
       <HeroSection />
-
       <ProfessionalServices />
-
-      {/* Services Section */}
       <HowItWorksSection />
       <ServicesSection />
-
       <ProfessionalSupport />
       <Contactform />
-     
-
-
-      {/* Testimonials Section */}
-      {/* Experts CTA Section */}
-      
       <WhyChooseUs />
       <WhyChooseUsSection />
       <TestimonialsSection />
       <ExpertsCTA />
       <WhyCustomersLoveUs />
-
-      {/* Why Customers Love Us Section */}
-      
-      {/* CTA Section */}
       <CTASection />
     </div>
   );
