@@ -230,11 +230,11 @@ const Footer = () => {
                     Blog
                   </Link>
                 </li>
-                <li>
+                {/* <li>
                   <Link href="/guides" className="text-gray-300 hover:text-brand-orange transition-colors text-sm">
                     Guides
                   </Link>
-                </li>
+                </li> */}
               </ul>
             </div>
 

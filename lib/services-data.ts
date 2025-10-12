@@ -410,7 +410,7 @@ export const allServicesData = [
             name: "Trademark Registration",
             href: "/services/trademark-registration",
             description: "Secure your brand identity with official trademark registration.",
-            price: "₹4,999",
+            price: "₹0",
             timeline: "2-5 Days",
             icon: "Stamp"
           },
@@ -418,7 +418,7 @@ export const allServicesData = [
             name: "Trademark Search",
             href: "/services/trademark-search",
             description: "Check if your brand name is available and avoid legal issues.",
-            price: "₹999",
+            price: "₹0",
             timeline: "1-2 Days",
             icon: "Search"
           },
@@ -426,23 +426,15 @@ export const allServicesData = [
             name: "Respond to TM Objection",
             href: "/services/tm-objection",
             description: "Professional response to objections raised by the registrar.",
-            price: "₹1,999",
+            price: "₹0",
             timeline: "2-4 Days",
             icon: "FileWarning"
           },
-          // {
-          //   name: "Trademark Watch",
-          //   href: "/services/trademark-watch",
-          //   description: "Stay informed about conflicting trademark filings.",
-          //   price: "₹1,499/year",
-          //   timeline: "Ongoing",
-          //   icon: "Eye"
-          // },
           {
             name: "Trademark Renewal",
             href: "/services/trademark-renewal",
             description: "Renew your trademark before it expires.",
-            price: "₹3,499",
+            price: "₹0",
             timeline: "3-5 Days",
             icon: "RefreshCw"
           },
@@ -450,7 +442,7 @@ export const allServicesData = [
             name: "Trademark Assignment",
             href: "/services/trademark-assignment",
             description: "Transfer your trademark rights legally.",
-            price: "₹2,499",
+            price: "₹0",
             timeline: "5-7 Days",
             icon: "ArrowRightLeft"
           },
@@ -458,7 +450,7 @@ export const allServicesData = [
             name: "International Trademark",
             href: "/services/international-trademark",
             description: "Protect your brand internationally with WIPO filing.",
-            price: "₹19,999",
+            price: "₹0",
             timeline: "15-20 Days",
             icon: "Globe"
           },
@@ -480,7 +472,7 @@ export const allServicesData = [
             name: "Copyright Registration",
             href: "/services/copyright-registration",
             description: "Protect your original work legally under copyright law.",
-            price: "₹2,999",
+            price: "₹0",
             timeline: "15-30 Days",
             icon: "PenLine"
           },
@@ -488,7 +480,7 @@ export const allServicesData = [
             name: "Copyright Music",
             href: "/services/copyright-music",
             description: "Register your original music compositions and sound recordings.",
-            price: "₹3,499",
+            price: "₹0",
             timeline: "15-30 Days",
             icon: "Music"
           }
@@ -502,7 +494,7 @@ export const allServicesData = [
             name: "Indian Patent Search",
             href: "/services/indian-patent-search",
             description: "Ensure your invention is unique before filing.",
-            price: "₹2,999",
+            price: "₹0",
             timeline: "3-5 Days",
             icon: "SearchCheck"
           },
@@ -510,7 +502,7 @@ export const allServicesData = [
             name: "Provisional Patent Application",
             href: "/services/provisional-patent",
             description: "Get a quick initial filing to secure your invention date.",
-            price: "₹8,999",
+            price: "₹0",
             timeline: "7-10 Days",
             icon: "ClipboardEdit"
           },
@@ -518,7 +510,7 @@ export const allServicesData = [
             name: "Patent Registration",
             href: "/services/patent-registration",
             description: "Complete patent filing with government approval.",
-            price: "₹19,999",
+            price: "₹0",
             timeline: "20-40 Days",
             icon: "ClipboardCheck"
           }
@@ -532,7 +524,7 @@ export const allServicesData = [
             name: "Logo Design",
             href: "/services/logo-design",
             description: "Custom logo design for your brand.",
-            price: "₹1,999",
+            price: "₹0",
             timeline: "3-5 Days",
             icon: "Image"
           },
@@ -540,7 +532,7 @@ export const allServicesData = [
             name: "Design Registration",
             href: "/services/design-registration",
             description: "Protect your visual product design legally.",
-            price: "₹4,999",
+            price: "₹0",
             timeline: "7-10 Days",
             icon: "Layout"
           }
@@ -560,7 +552,7 @@ export const allServicesData = [
             name: "Private Limited Company",
             href: "/services/pvt-ltd",
             description: "Incorporate a Pvt Ltd company with legal compliance.",
-            price: "₹6,999",
+            price: "₹0",
             timeline: "7-10 Days",
             icon: "Briefcase"
           },
@@ -568,7 +560,7 @@ export const allServicesData = [
             name: "Limited Liability Partnership",
             href: "/services/llp",
             description: "Register your LLP to enjoy flexibility and protection.",
-            price: "₹5,999",
+            price: "₹0",
             timeline: "7 Days",
             icon: "Users"
           },
@@ -576,7 +568,7 @@ export const allServicesData = [
             name: "One Person Company",
             href: "/services/opc",
             description: "Start your own business with limited liability.",
-            price: "₹6,499",
+            price: "₹0",
             timeline: "5-7 Days",
             icon: "User"
           },
@@ -584,7 +576,7 @@ export const allServicesData = [
             name: "Sole Proprietorship",
             href: "/services/sole-proprietorship",
             description: "Simplest way to start your business.",
-            price: "₹2,999",
+            price: "₹0",
             timeline: "2-3 Days",
             icon: "UserCircle"
           },
@@ -592,7 +584,7 @@ export const allServicesData = [
             name: "Startup India Registration",
             href: "/services/startup-india-registration",
             description: "Simplest way to start your business.",
-            price: "₹2,999",
+            price: "₹0",
             timeline: "2-3 Days",
             icon: "UserCircle"
           },
@@ -600,7 +592,7 @@ export const allServicesData = [
             name: "Partnership Firm",
             href: "/services/partnership-firm",
             description: "Simplest way to start your business.",
-            price: "₹2,999",
+            price: "₹0",
             timeline: "2-3 Days",
             icon: "UserCircle"
           },
@@ -608,7 +600,7 @@ export const allServicesData = [
             name: "Nidhi Company",
             href: "/services/nidhi-company",
             description: "Simplest way to start your business.",
-            price: "₹2,999",
+            price: "₹0",
             timeline: "2-3 Days",
             icon: "UserCircle"
           }
@@ -622,7 +614,7 @@ export const allServicesData = [
             name: "FSSAI Registration",
             href: "/services/fssai-registration",
             description: "Food license registration under FSSAI.",
-            price: "₹1,499",
+            price: "₹0",
             timeline: "3-5 Days",
             icon: "Utensils"
           }
@@ -636,7 +628,7 @@ export const allServicesData = [
             name: "ISO Registration",
             href: "/services/iso-registration",
             description: "Get ISO certification for your business standards.",
-            price: "₹3,999",
+            price: "₹0",
             timeline: "5-7 Days",
             icon: "Award"
           }
@@ -656,7 +648,7 @@ export const allServicesData = [
             name: "GST Registration",
             href: "/services/gst-registration",
             description: "Apply for GST number for your business.",
-            price: "₹999",
+            price: "₹0",
             timeline: "2-4 Days",
             icon: "ClipboardPlus"
           },
@@ -664,7 +656,7 @@ export const allServicesData = [
             name: "GST Filing",
             href: "/services/gst-filing",
             description: "Monthly or quarterly GST returns filing.",
-            price: "₹499/month",
+            price: "₹0/month",
             timeline: "Monthly",
             icon: "FileText"
           },
@@ -672,7 +664,7 @@ export const allServicesData = [
             name: "GST Cancellation and Revocation",
             href: "/services/gst-cancellation",
             description: "Cancel or revive your GST number.",
-            price: "₹1,499",
+            price: "₹0",
             timeline: "2-4 Days",
             icon: "Ban"
           }
@@ -686,7 +678,7 @@ export const allServicesData = [
             name: "Income Tax Filing",
             href: "/services/itr-filing",
             description: "File your ITR for salaried or business income.",
-            price: "₹799",
+            price: "₹0",
             timeline: "1-2 Days",
             icon: "FileSignature"
           },
@@ -694,7 +686,7 @@ export const allServicesData = [
             name: "Tax Planning",
             href: "/services/tax-planning",
             description: "Plan your taxes to reduce liability.",
-            price: "₹1,999",
+            price: "₹0",
             timeline: "Consultation Based",
             icon: "CalendarCheck"
           }

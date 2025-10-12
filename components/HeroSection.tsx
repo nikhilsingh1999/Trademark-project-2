@@ -205,42 +205,14 @@
 "use client";
 
 import React from "react";
-import { Globe, Building2, ShieldCheck } from "lucide-react";
+import { Globe, Building2, ShieldCheck, Search } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import SearchBar from "./SearchBar";
+
 
 export default function LegalDharaHero() {
-  // const words = ["Registration at ₹0", "Taxation at ₹0", "Copyrights at ₹0", "Licensing at ₹0"];
-  // const [currentWordIndex, setCurrentWordIndex] = useState(0);
-  // const [displayedText, setDisplayedText] = useState("");
-  // const [isDeleting, setIsDeleting] = useState(false);
-  // const [speed, setSpeed] = useState(120); // default typing speed
 
-  // useEffect(() => {
-  //   const currentWord = words[currentWordIndex];
-
-  //   const type = () => {
-  //     if (!isDeleting) {
-  //       // Typing forward
-  //       setDisplayedText((prev) => currentWord.substring(0, prev.length + 1));
-  //       setSpeed(120);
-  //       if (displayedText === currentWord) {
-  //         setTimeout(() => setIsDeleting(true), 1000); // wait 1s before deleting
-  //       }
-  //     } else {
-  //       // Deleting backward
-  //       setDisplayedText((prev) => currentWord.substring(0, prev.length - 1));
-  //       setSpeed(60);
-  //       if (displayedText === "") {
-  //         setIsDeleting(false);
-  //         setCurrentWordIndex((prev) => (prev + 1) % words.length);
-  //       }
-  //     }
-  //   };
-
-  //   const timer = setTimeout(type, speed);
-  //   return () => clearTimeout(timer);
-  // }, [displayedText, isDeleting, currentWordIndex, speed, words]);
 
   return (
     <div className="flex flex-col">
@@ -274,6 +246,9 @@ export default function LegalDharaHero() {
               Get expert support from start to finish — fast, reliable, and hassle-free.
             </span>
           </p>
+           {/* 🔎 Search Bar Section */}
+           <SearchBar />
+
           <Link
             href="/services"
             className="self-start inline-flex items-center gap-2 sm:gap-3 bg-deep-blue text-white hover:text-brand-orange px-5 sm:px-6 py-2.5 sm:py-3 rounded-full text-base sm:text-lg font-semibold hover:bg-gray-800 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
@@ -289,6 +264,7 @@ export default function LegalDharaHero() {
             </span>
             START NOW
           </Link>
+
         </div>
 
         {/* Right Side - Image */}
@@ -347,7 +323,7 @@ export default function LegalDharaHero() {
   </p>
    </div>
   
- 
+  <SearchBar /> 
   
   
 

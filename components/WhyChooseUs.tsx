@@ -84,21 +84,22 @@ export default function TrademarkFilingSection() {
     {/* Duplicate your icons twice for seamless loop */}
     {[...Array(2)].map((_, i) => (
       <div key={i} className="flex gap-12">
+        <Image src="/ama.png" alt="VRPay" width={80} height={30}  />
+        <Image src="/google.png" alt="VRPay" width={70} height={30} className="w-12 sm:w-16" />
         <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
         <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
+  
         <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
         <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
         <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
-           <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
+         <Image src="/ama.png" alt="VRPay" width={80} height={30} className="w-12 sm:w-16" />
+        <Image src="/google.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
         <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
+          <Image src="/ama.png" alt="VRPay" width={80} height={30} className="w-12 sm:w-16" />
+        <Image src="/google.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
         <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
         <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
         <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-intel-24.png" alt="Intel" width={60} height={30} className="w-12 sm:w-16" />
         <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
         {/* Add the rest of your icons here */}
       </div>

@@ -17,6 +17,8 @@ import {
   Copyright,
   Lightbulb,
   Palette,
+
+  BadgeIndianRupeeIcon
 } from "lucide-react"
 
 const Header = () => {
@@ -169,9 +171,9 @@ const Header = () => {
               Services
             </Link>
 
-            <Link href="/about" className="flex items-center text-white hover:text-brand-orange transition-colors">
-              <Info className="h-4 w-4 mr-2" />
-              About
+            <Link href="/pricing" className="flex items-center text-white hover:text-brand-orange transition-colors">
+              <BadgeIndianRupeeIcon className="h-4 w-4 mr-2" />
+              Pricing
             </Link>
 
             <Button

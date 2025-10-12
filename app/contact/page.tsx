@@ -6,8 +6,8 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { Badge } from '@/components/ui/badge';
-import { Phone, Mail, MapPin, Clock, MessageCircle, Send, Users, Award, Shield, CheckCircle } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, MessageCircle, Send, Users, Award, Shield, CheckCircle, ArrowRight } from 'lucide-react';
+import StatCounter from '@/components/StatCounter';
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -26,25 +26,25 @@ export default function ContactPage() {
 
   const contactInfo = [
     {
-      icon: <Phone className="h-6 w-6 text-brand-orange" />,
+      icon: <Phone className="w-5 h-5" />,
       title: "Phone",
       details: ["+91 9424440004", "+91 80123 45678"],
       description: "Call us for immediate assistance"
     },
     {
-      icon: <Mail className="h-6 w-6 text-brand-orange" />,
+      icon: <Mail className="w-5 h-5" />,
       title: "Email",
       details: ["info@trademarkfiling.in", "support@trademarkfiling.in"],
       description: "Send us your queries anytime"
     },
     {
-      icon: <MapPin className="h-6 w-6 text-brand-orange" />,
+      icon: <MapPin className="w-5 h-5" />,
       title: "Office Address",
-      details: ["7th Floor, Rajani Bhawan, OPPOSITE Hight court"," Mahtma Gandhi Road, ", "Indore, Madhya Pradesh"],
+      details: ["7th Floor, Rajani Bhawan", "OPPOSITE High court", "Mahatma Gandhi Road", "Indore, Madhya Pradesh"],
       description: "Visit our office for in-person consultation"
     },
     {
-      icon: <Clock className="h-6 w-6 text-brand-orange" />,
+      icon: <Clock className="w-5 h-5" />,
       title: "Business Hours",
       details: ["Mon - Fri: 9:00 AM - 6:00 PM", "Sat: 10:00 AM - 4:00 PM"],
       description: "We're here when you need us"
@@ -54,7 +54,7 @@ export default function ContactPage() {
   const offices = [
     {
       city: "Indore",
-      address: "7th Floor, Rajani Bhawan,OPPOSITE Hight court,Mahtma Gandhi Road,Indore, Madhya Pradesh",
+      address: "7th Floor, Rajani Bhawan, OPPOSITE High court, Mahatma Gandhi Road, Indore, Madhya Pradesh",
       phone: "+91 9424440004",
       email: "info@trademarkfiling.in"
     },
@@ -98,187 +98,221 @@ export default function ContactPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50">
-      {/* Hero Section with Modern Design */}
-      <section className="relative py-20 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-deep-blue/5 to-brand-orange/5"></div>
-        <div className="container mx-auto px-4 md:px-6 lg:px-8 relative">
-          <div className="text-center mb-16">
-            <div className="inline-flex items-center space-x-2 bg-brand-orange/10 px-4 py-2 rounded-full mb-6">
-              <MessageCircle className="h-5 w-5 text-brand-orange" />
-              <span className="text-brand-orange font-medium">Get In Touch</span>
+    <div className="min-h-screen bg-white">
+      {/* Hero Section */}
+      <section className="relative bg-gradient-to-br from-[#071B34] via-[#0a2442] to-[#071B34] py-16 md:py-24 overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-20 left-10 w-72 h-72 bg-[#EAB308] rounded-full blur-3xl"></div>
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-[#EAB308] rounded-full blur-3xl"></div>
+        </div>
+        
+        <div className="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+          <div className="text-center max-w-4xl mx-auto mb-12">
+            <div className="inline-flex items-center gap-2 bg-[#EAB308]/20 backdrop-blur-sm px-5 py-2.5 rounded-full mb-6 border border-[#EAB308]/30">
+              <MessageCircle className="w-4 h-4 text-[#EAB308]" />
+              <span className="text-[#EAB308] font-semibold text-sm tracking-wide">GET IN TOUCH</span>
             </div>
-            <h1 className="text-4xl md:text-6xl font-bold font-poppins text-deep-blue mb-6">
+            
+            <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
               Let's Start Your
-              <span className="text-brand-orange"> Legal Journey</span>
+              <span className="text-[#EAB308]"> Legal Journey</span>
             </h1>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+            
+            <p className="text-base md:text-lg text-gray-300 leading-relaxed max-w-2xl mx-auto">
               Connect with India's most trusted legal experts. Get personalized solutions for all your business legal needs with 24/7 support and guaranteed results.
             </p>
           </div>
 
-          {/* Stats Section */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
-            <div className="text-center">
-              <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow">
-                <Users className="h-8 w-8 text-brand-orange mx-auto mb-3" />
-                <div className="text-3xl font-bold text-deep-blue">10K+</div>
-                <div className="text-gray-600">Happy Clients</div>
+          {/* Stats Grid */}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 max-w-5xl mx-auto">
+            {[
+              { icon: Users, value: 10, suffix: 'k+', label: 'Happy Clients' },
+              { icon: Award, value: 99, suffix: '%', label: 'Success Rate' },
+              { icon: Shield, value: '24/7', suffix: '', label: 'Support', noCounter: true },
+              { icon: CheckCircle, value: 5, suffix: '+', label: 'Years Experience' }
+            ].map((stat, idx) => (
+              <div key={idx} className="bg-white/10 backdrop-blur-md rounded-2xl p-4 md:p-6 border border-white/20 hover:bg-white/15 transition-all duration-300">
+                <stat.icon className="w-6 h-6 md:w-8 md:h-8 text-[#EAB308] mx-auto mb-3" />
+                <div className="text-2xl md:text-3xl font-bold text-white mb-1">
+                  {stat.noCounter ? stat.value : (
+                    <StatCounter
+                      endValue={stat.value}
+                      duration={1500}
+                      increment={Number(stat.value) > 100 ? 10 : 1}
+                      suffix={stat.suffix}
+                    />
+                  )}
+                </div>
+                <div className="text-xs md:text-sm text-gray-300">{stat.label}</div>
               </div>
-            </div>
-            <div className="text-center">
-              <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow">
-                <Award className="h-8 w-8 text-brand-orange mx-auto mb-3" />
-                <div className="text-3xl font-bold text-deep-blue">99%</div>
-                <div className="text-gray-600">Success Rate</div>
-              </div>
-            </div>
-            <div className="text-center">
-              <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow">
-                <Shield className="h-8 w-8 text-brand-orange mx-auto mb-3" />
-                <div className="text-3xl font-bold text-deep-blue">24/7</div>
-                <div className="text-gray-600">Support</div>
-              </div>
-            </div>
-            <div className="text-center">
-              <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow">
-                <CheckCircle className="h-8 w-8 text-brand-orange mx-auto mb-3" />
-                <div className="text-3xl font-bold text-deep-blue">5+</div>
-                <div className="text-gray-600">Years Experience</div>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
 
       {/* Main Contact Section */}
-      <section className="py-16">
+      <section className="py-12 md:py-20 bg-gray-50">
         <div className="container mx-auto px-4 md:px-6 lg:px-8">
-
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
-          {/* Contact Form */}
-          <Card className="p-8 shadow-2xl border-0 bg-white/80 backdrop-blur-sm">
-            <CardHeader>
-              <CardTitle className="text-3xl text-deep-blue flex items-center font-poppins">
-                <Send className="h-6 w-6 mr-3 text-brand-orange" />
-                Send Us a Message
-              </CardTitle>
-              <p className="text-gray-600 mt-2">Fill out the form below and we'll get back to you within 24 hours</p>
-            </CardHeader>
-            <CardContent>
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <Input
-                    placeholder="Full Name *"
-                    className="h-12 border-2 focus:border-brand-orange"
-                    value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    required
-                  />
-                  <Input
-                    placeholder="Phone Number *"
-                    className="h-12 border-2 focus:border-brand-orange"
-                    value={formData.phone}
-                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    required
-                  />
-                </div>
-                
-                <Input
-                  placeholder="Email Address *"
-                  className="h-12 border-2 focus:border-brand-orange"
-                  type="email"
-                  value={formData.email}
-                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  required
-                />
-                
-                <Select onValueChange={(value) => setFormData({ ...formData, service: value })}>
-                  <SelectTrigger className="h-12 border-2 focus:border-brand-orange">
-                    <SelectValue placeholder="Select Service *" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="trademark">Trademark Registration</SelectItem>
-                    <SelectItem value="gst">GST Registration</SelectItem>
-                    <SelectItem value="company">Company Registration</SelectItem>
-                    <SelectItem value="ipr">IPR Services</SelectItem>
-                    <SelectItem value="tax">Tax Filing</SelectItem>
-                    <SelectItem value="compliance">Legal Compliance</SelectItem>
-                    <SelectItem value="other">Other</SelectItem>
-                  </SelectContent>
-                </Select>
-                
-                <Textarea
-                  placeholder="Tell us about your requirements..."
-                  className="border-2 focus:border-brand-orange"
-                  rows={5}
-                  value={formData.message}
-                  onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                />
-                
-                <Button type="submit" className="w-full h-12 bg-gradient-to-r from-brand-orange to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-semibold text-lg shadow-lg">
-                  Send Message
-                </Button>
-              </form>
-            </CardContent>
-          </Card>
-
-          {/* Contact Information */}
-          <div className="space-y-6">
-            {contactInfo.map((info, index) => (
-              <Card key={index} className="p-6 hover:shadow-xl transition-all duration-300 border-0 bg-white/80 backdrop-blur-sm hover:scale-105">
-                <div className="flex items-start space-x-4">
-                  <div className="flex-shrink-0 bg-brand-orange/10 p-3 rounded-full">{info.icon}</div>
-                  <div className="flex-1">
-                    <h3 className="text-xl font-bold text-deep-blue mb-2">{info.title}</h3>
-                    {info.details.map((detail, idx) => (
-                      <p key={idx} className="text-gray-700 font-medium text-lg">{detail}</p>
-                    ))}
-                    <p className="text-gray-600 mt-2">{info.description}</p>
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 max-w-7xl mx-auto">
+            
+            {/* Contact Form - Takes 3 columns */}
+            <div className="lg:col-span-3">
+              <Card className="border-0 shadow-xl bg-white overflow-hidden">
+                <CardHeader className="bg-gradient-to-r from-[#071B34] to-[#0a2442] text-white p-6 md:p-8">
+                  <div className="flex items-center gap-3 mb-2">
+                    <div className="p-2 bg-[#EAB308]/20 rounded-lg">
+                      <Send className="w-5 h-5 md:w-6 md:h-6 text-[#EAB308]" />
+                    </div>
+                    <CardTitle className="text-2xl md:text-3xl font-bold">Send Us a Message</CardTitle>
                   </div>
-                </div>
+                  <p className="text-gray-300 text-sm md:text-base">Fill out the form and we'll get back to you within 24 hours</p>
+                </CardHeader>
+                
+                <CardContent className="p-6 md:p-8">
+                  <form onSubmit={handleSubmit} className="space-y-5">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div>
+                        <label className="block text-sm font-semibold text-[#071B34] mb-2">Full Name *</label>
+                        <Input
+                          placeholder="Enter your name"
+                          className="h-11 border-2 border-gray-200 focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 transition-all"
+                          value={formData.name}
+                          onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                          required
+                        />
+                      </div>
+                      <div>
+                        <label className="block text-sm font-semibold text-[#071B34] mb-2">Phone Number *</label>
+                        <Input
+                          placeholder="Enter phone number"
+                          className="h-11 border-2 border-gray-200 focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 transition-all"
+                          value={formData.phone}
+                          onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                          required
+                        />
+                      </div>
+                    </div>
+                    
+                    <div>
+                      <label className="block text-sm font-semibold text-[#071B34] mb-2">Email Address *</label>
+                      <Input
+                        placeholder="Enter your email"
+                        className="h-11 border-2 border-gray-200 focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 transition-all"
+                        type="email"
+                        value={formData.email}
+                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                        required
+                      />
+                    </div>
+                    
+                    <div>
+                      <label className="block text-sm font-semibold text-[#071B34] mb-2">Select Service *</label>
+                      <Select onValueChange={(value) => setFormData({ ...formData, service: value })}>
+                        <SelectTrigger className="h-11 border-2 border-gray-200 focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 transition-all">
+                          <SelectValue placeholder="Choose a service" />
+                        </SelectTrigger>
+                        <SelectContent>
+                          <SelectItem value="trademark">Trademark Registration</SelectItem>
+                          <SelectItem value="gst">GST Registration</SelectItem>
+                          <SelectItem value="company">Company Registration</SelectItem>
+                          <SelectItem value="ipr">IPR Services</SelectItem>
+                          <SelectItem value="tax">Tax Filing</SelectItem>
+                          <SelectItem value="compliance">Legal Compliance</SelectItem>
+                          <SelectItem value="other">Other</SelectItem>
+                        </SelectContent>
+                      </Select>
+                    </div>
+                    
+                    <div>
+                      <label className="block text-sm font-semibold text-[#071B34] mb-2">Your Message</label>
+                      <Textarea
+                        placeholder="Tell us about your requirements..."
+                        className="border-2 border-gray-200 focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 transition-all min-h-[120px] resize-none"
+                        value={formData.message}
+                        onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                      />
+                    </div>
+                    
+                    <Button 
+                      type="submit" 
+                      className="w-full h-12 bg-[#EAB308] hover:bg-[#d9a307] text-[#071B34] font-bold text-base shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2"
+                    >
+                      Send Message
+                      <ArrowRight className="w-5 h-5" />
+                    </Button>
+                  </form>
+                </CardContent>
               </Card>
-            ))}
+            </div>
 
-            {/* WhatsApp */}
-            <Card className="p-6 bg-gradient-to-r from-green-50 to-green-100 border-2 border-green-200 hover:shadow-xl transition-all duration-300">
-              <div className="flex items-center space-x-4">
-                <div className="bg-green-500 p-3 rounded-full">
-                  <MessageCircle className="h-8 w-8 text-white" />
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-green-800">WhatsApp Support</h3>
-                  <p className="text-green-700 font-medium text-lg">+91 94244 40004</p>
-                  <p className="text-green-600">Get instant responses on WhatsApp</p>
-                </div>
-              </div>
-            </Card>
+            {/* Contact Info - Takes 2 columns */}
+            <div className="lg:col-span-2 space-y-4">
+              {contactInfo.map((info, index) => (
+                <Card key={index} className="border-0 shadow-md hover:shadow-lg transition-all duration-300 bg-white group">
+                  <CardContent className="p-5">
+                    <div className="flex items-start gap-4">
+                      <div className="flex-shrink-0 p-3 bg-[#EAB308]/10 rounded-xl group-hover:bg-[#EAB308]/20 transition-colors">
+                        <div className="text-[#EAB308]">{info.icon}</div>
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <h3 className="text-lg font-bold text-[#071B34] mb-2">{info.title}</h3>
+                        {info.details.map((detail, idx) => (
+                          <p key={idx} className="text-sm text-gray-700 font-medium break-words">{detail}</p>
+                        ))}
+                        <p className="text-xs text-gray-500 mt-2">{info.description}</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              ))}
+
+              {/* WhatsApp Card */}
+              <Card className="border-0 bg-gradient-to-br from-green-500 to-green-600 shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden group">
+                <CardContent className="p-5">
+                  <div className="flex items-center gap-4">
+                    <div className="flex-shrink-0 p-3 bg-white/20 backdrop-blur-sm rounded-xl group-hover:bg-white/30 transition-colors">
+                      <MessageCircle className="w-6 h-6 text-white" />
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="text-lg font-bold text-white mb-1">WhatsApp Support</h3>
+                      <p className="text-white/90 font-semibold text-base">+91 94244 40004</p>
+                      <p className="text-white/80 text-xs mt-1">Get instant responses on WhatsApp</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
           </div>
-        </div>
         </div>
       </section>
 
-        {/* Office Locations */}
-      <section className="py-16 bg-white">
+      {/* Office Locations */}
+      <section className="py-12 md:py-20 bg-white">
         <div className="container mx-auto px-4 md:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-center text-deep-blue mb-12">Our Office Locations</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#071B34] mb-3">Our Office Locations</h2>
+            <p className="text-gray-600">Visit us at any of our branches across India</p>
+          </div>
+          
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
             {offices.map((office, index) => (
-              <Card key={index} className="p-6 hover:shadow-xl transition-all duration-300 border-0 bg-gradient-to-br from-white to-gray-50 hover:scale-105">
-                <CardContent className="space-y-4">
-                  <h3 className="text-2xl font-bold text-deep-blue">{office.city}</h3>
-                  <div className="space-y-2 text-sm">
-                    <div className="flex items-start space-x-2">
-                      <MapPin className="h-4 w-4 text-brand-orange mt-0.5 flex-shrink-0" />
-                      <span className="text-gray-700">{office.address}</span>
+              <Card key={index} className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 bg-white group hover:-translate-y-1">
+                <CardContent className="p-6">
+                  <div className="mb-4 pb-4 border-b-2 border-[#EAB308]/20">
+                    <h3 className="text-xl font-bold text-[#071B34] group-hover:text-[#EAB308] transition-colors">{office.city}</h3>
+                  </div>
+                  <div className="space-y-3">
+                    <div className="flex items-start gap-3">
+                      <MapPin className="w-4 h-4 text-[#EAB308] mt-0.5 flex-shrink-0" />
+                      <span className="text-sm text-gray-700 leading-relaxed">{office.address}</span>
                     </div>
-                    <div className="flex items-center space-x-2">
-                      <Phone className="h-4 w-4 text-brand-orange" />
-                      <span className="text-gray-700">{office.phone}</span>
+                    <div className="flex items-center gap-3">
+                      <Phone className="w-4 h-4 text-[#EAB308] flex-shrink-0" />
+                      <span className="text-sm text-gray-700 font-medium">{office.phone}</span>
                     </div>
-                    <div className="flex items-center space-x-2">
-                      <Mail className="h-4 w-4 text-brand-orange" />
-                      <span className="text-gray-700">{office.email}</span>
+                    <div className="flex items-center gap-3">
+                      <Mail className="w-4 h-4 text-[#EAB308] flex-shrink-0" />
+                      <span className="text-sm text-gray-700 break-all">{office.email}</span>
                     </div>
                   </div>
                 </CardContent>
@@ -288,33 +322,49 @@ export default function ContactPage() {
         </div>
       </section>
 
-        {/* FAQ Section */}
-      <section className="py-16 bg-gray-50">
+      {/* FAQ Section */}
+      <section className="py-12 md:py-20 bg-gray-50">
         <div className="container mx-auto px-4 md:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-center text-deep-blue mb-12">Frequently Asked Questions</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#071B34] mb-3">Frequently Asked Questions</h2>
+            <p className="text-gray-600">Quick answers to questions you may have</p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
             {faqs.map((faq, index) => (
-              <Card key={index} className="p-6 hover:shadow-xl transition-all duration-300 border-0 bg-white">
-                <h3 className="text-xl font-bold text-deep-blue mb-3">{faq.question}</h3>
-                <p className="text-gray-600">{faq.answer}</p>
+              <Card key={index} className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 bg-white group">
+                <CardContent className="p-6">
+                  <div className="flex items-start gap-3 mb-3">
+                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#EAB308]/10 flex items-center justify-center group-hover:bg-[#EAB308]/20 transition-colors">
+                      <span className="text-[#EAB308] font-bold text-sm">Q</span>
+                    </div>
+                    <h3 className="text-lg font-bold text-[#071B34] leading-tight">{faq.question}</h3>
+                  </div>
+                  <p className="text-gray-600 text-sm leading-relaxed pl-11">{faq.answer}</p>
+                </CardContent>
               </Card>
             ))}
           </div>
         </div>
       </section>
 
-        {/* CTA Section */}
-      <section className="py-16 bg-deep-blue">
-        <div className="container mx-auto px-4 md:px-6 lg:px-8">
-          <div className="text-center text-white">
-            <h2 className="text-4xl font-bold font-poppins mb-4">Ready to Get Started?</h2>
-            <p className="text-xl mb-8">Schedule a free consultation with our experts today</p>
+      {/* CTA Section */}
+      <section className="py-12 md:py-20 bg-gradient-to-r from-[#071B34] to-[#0a2442] relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-0 right-0 w-96 h-96 bg-[#EAB308] rounded-full blur-3xl"></div>
+        </div>
+        
+        <div className="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+          <div className="text-center text-white max-w-3xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Get Started?</h2>
+            <p className="text-base md:text-lg text-gray-300 mb-8">Schedule a free consultation with our experts today</p>
+            
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-brand-orange hover:bg-orange-600 text-black px-8 py-4 text-lg">
+              <Button size="lg" className="bg-[#EAB308] hover:bg-[#d9a307] text-[#071B34] font-bold px-8 h-12 text-base shadow-lg hover:shadow-xl transition-all">
                 Book Free Consultation
               </Button>
-              <Button size="lg" variant="outline" className="border-white text-black hover:bg-grey hover:text-deep-blue px-8 py-4 text-lg">
-                Call Now: +91 9424440004
+              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-[#071B34] font-bold px-8 h-12 text-base transition-all">
+                Call: +91 9424440004
               </Button>
             </div>
           </div>

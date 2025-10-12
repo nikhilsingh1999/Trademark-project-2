@@ -52,6 +52,30 @@
   animation: shake-blink 1s ease-in-out infinite;
 }
 
+/* ✅ Modern Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;              /* thin scrollbar */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent; /* transparent track */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(234, 179, 8, 0.4); /* golden color like your theme */
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(234, 179, 8, 0.6); /* darker on hover */
+}
+
+/* Firefox support */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(234, 179, 8, 0.4) transparent;
+}
+
 
 
 @layer base {

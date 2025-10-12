@@ -31,7 +31,7 @@ const howItWorksSteps = [
     detailedDescription:
       "Browse through our extensive catalog of legal services, compare features, and select the perfect solution for your business requirements.",
     icon: <Target className="w-8 h-8" />,
-    time: "2 mins",
+    time: "Instant",
     features: ["100+ Services Available", "Expert Recommendations", "Instant Quotes"],
   },
   {
@@ -41,7 +41,7 @@ const howItWorksSteps = [
     detailedDescription:
       "Complete our user-friendly form with your business details. Our secure system ensures your information is protected.",
     icon: <CheckCircle className="w-8 h-8" />,
-    time: "5 mins",
+    time: "Instant",
     features: ["Secure Data Handling", "Auto-Save Progress", "Mobile Friendly"],
   },
   {
@@ -51,7 +51,7 @@ const howItWorksSteps = [
     detailedDescription:
       "Within 30 minutes, our certified experts will call you to understand your specific needs and provide personalized guidance.",
     icon: <Phone className="w-8 h-8" />,
-    time: "30 mins",
+    time: "Instant",
     features: ["Certified Experts", "Free Consultation", "Personalized Advice"],
   },
   {
@@ -61,7 +61,7 @@ const howItWorksSteps = [
     detailedDescription:
       "Our experienced team takes care of all documentation, government filings, and follow-ups until completion.",
     icon: <Shield className="w-8 h-8" />,
-    time: "7-15 days",
+    time: "12-24 Hours",
     features: ["Complete Documentation", "Government Filing", "Regular Updates"],
   },
 ]
