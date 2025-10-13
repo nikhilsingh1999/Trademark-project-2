@@ -1,5 +1,6 @@
 import type { Config } from 'tailwindcss';
 
+
 const config: Config = {
   darkMode: ['class'],
   content: [
@@ -9,6 +10,10 @@ const config: Config = {
   ],
   theme: {
     extend: {
+       fontFamily: {
+        urbanist: ['Urbanist', 'sans-serif'],
+        },
+
       colors: {
         'deep-blue': '#071B34',
         'brand-orange': '#EAB308',
@@ -61,9 +66,6 @@ const config: Config = {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic':
           'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
-      },
-      fontFamily: {
-        'poppins': ['var(--font-poppins)', 'sans-serif'],
       },
       borderRadius: {
         lg: 'var(--radius)',

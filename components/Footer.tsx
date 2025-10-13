@@ -25,6 +25,7 @@ import {
   RefreshCcwDot,
   FileSearch,
 } from "lucide-react"
+import Image from "next/image"
 
 const Footer = () => {
   const [openMobileCategory, setOpenMobileCategory] = useState<string | null>(null)
@@ -189,7 +190,15 @@ const Footer = () => {
           {/* Left Column: Company Info, Contact, Quick Links */}
           <div className="lg:col-span-1 order-last lg:order-none">
             <div className="flex items-center space-x-2 mb-4 justify-center">
-              <Scale className="h-8 w-8 text-brand-orange" />
+              {/* <Scale className="h-8 w-8 text-brand-orange" /> */}
+              <Image
+                        src="/assets/LD2.jpg"
+                        alt="LOGO"
+                        width={40}
+                        height={40}
+                        className="object-contain rounded-md"
+                        priority
+                />       
               <span className="text-xl font-bold ">Legal Dhara</span>
             </div>
             <p className="text-gray-300 text-sm mb-4 text-center">

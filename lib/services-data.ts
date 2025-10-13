@@ -49,7 +49,7 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    name: "Trademark Registration",
+    name: "Trademark Registration Consultancy",
     href: "/services/trademark-registration",
     description: "Register your trademark with expert assistance and ensure complete legal protection for your brand.", // Updated description for the main hero tagline
     icon: "Trademark", // Example icon name
@@ -407,7 +407,7 @@ export const allServicesData = [
         icon: "Scale",
         services: [
           {
-            name: "Trademark Registration",
+            name: "Trademark Registration Consultancy",
             href: "/services/trademark-registration",
             description: "Secure your brand identity with official trademark registration.",
             price: "₹0",
@@ -415,7 +415,7 @@ export const allServicesData = [
             icon: "Stamp"
           },
           {
-            name: "Trademark Search",
+            name: "Trademark Search ",
             href: "/services/trademark-search",
             description: "Check if your brand name is available and avoid legal issues.",
             price: "₹0",
@@ -423,7 +423,7 @@ export const allServicesData = [
             icon: "Search"
           },
           {
-            name: "Respond to TM Objection",
+            name: "Respond to TM Objection Consultancy",
             href: "/services/tm-objection",
             description: "Professional response to objections raised by the registrar.",
             price: "₹0",
@@ -431,7 +431,7 @@ export const allServicesData = [
             icon: "FileWarning"
           },
           {
-            name: "Trademark Renewal",
+            name: "Trademark Renewal Consultancy",
             href: "/services/trademark-renewal",
             description: "Renew your trademark before it expires.",
             price: "₹0",
@@ -439,7 +439,7 @@ export const allServicesData = [
             icon: "RefreshCw"
           },
           {
-            name: "Trademark Assignment",
+            name: "Trademark Assignment Consultancy",
             href: "/services/trademark-assignment",
             description: "Transfer your trademark rights legally.",
             price: "₹0",
@@ -447,7 +447,7 @@ export const allServicesData = [
             icon: "ArrowRightLeft"
           },
           {
-            name: "International Trademark",
+            name: "International Trademark Consultancy",
             href: "/services/international-trademark",
             description: "Protect your brand internationally with WIPO filing.",
             price: "₹0",
@@ -469,7 +469,7 @@ export const allServicesData = [
         icon: "Copyright",
         services: [
           {
-            name: "Copyright Registration",
+            name: "Copyright Registration Consultancy",
             href: "/services/copyright-registration",
             description: "Protect your original work legally under copyright law.",
             price: "₹0",
@@ -477,7 +477,7 @@ export const allServicesData = [
             icon: "PenLine"
           },
           {
-            name: "Copyright Music",
+            name: "Copyright Music Consultancy",
             href: "/services/copyright-music",
             description: "Register your original music compositions and sound recordings.",
             price: "₹0",
@@ -491,7 +491,7 @@ export const allServicesData = [
         icon: "Lightbulb",
         services: [
           {
-            name: "Indian Patent Search",
+            name: "Indian Patent Search Consultancy",
             href: "/services/indian-patent-search",
             description: "Ensure your invention is unique before filing.",
             price: "₹0",
@@ -499,7 +499,7 @@ export const allServicesData = [
             icon: "SearchCheck"
           },
           {
-            name: "Provisional Patent Application",
+            name: "Provisional Patent Application Consultancy",
             href: "/services/provisional-patent",
             description: "Get a quick initial filing to secure your invention date.",
             price: "₹0",
@@ -507,7 +507,7 @@ export const allServicesData = [
             icon: "ClipboardEdit"
           },
           {
-            name: "Patent Registration",
+            name: "Patent Registration Consultancy",
             href: "/services/patent-registration",
             description: "Complete patent filing with government approval.",
             price: "₹0",
@@ -521,7 +521,7 @@ export const allServicesData = [
         icon: "Palette",
         services: [
           {
-            name: "Logo Design",
+            name: "Logo Design Consultancy",
             href: "/services/logo-design",
             description: "Custom logo design for your brand.",
             price: "₹0",
@@ -529,7 +529,7 @@ export const allServicesData = [
             icon: "Image"
           },
           {
-            name: "Design Registration",
+            name: "Design Registration Consultancy",
             href: "/services/design-registration",
             description: "Protect your visual product design legally.",
             price: "₹0",
@@ -549,7 +549,7 @@ export const allServicesData = [
         icon: "Building",
         services: [
           {
-            name: "Private Limited Company",
+            name: "Private Limited Company Consultancy",
             href: "/services/pvt-ltd",
             description: "Incorporate a Pvt Ltd company with legal compliance.",
             price: "₹0",
@@ -557,7 +557,7 @@ export const allServicesData = [
             icon: "Briefcase"
           },
           {
-            name: "Limited Liability Partnership",
+            name: "Limited Liability Partnership Consultancy",
             href: "/services/llp",
             description: "Register your LLP to enjoy flexibility and protection.",
             price: "₹0",
@@ -565,7 +565,7 @@ export const allServicesData = [
             icon: "Users"
           },
           {
-            name: "One Person Company",
+            name: "One Person Company Consultancy",
             href: "/services/opc",
             description: "Start your own business with limited liability.",
             price: "₹0",
@@ -573,7 +573,7 @@ export const allServicesData = [
             icon: "User"
           },
           {
-            name: "Sole Proprietorship",
+            name: "Sole Proprietorship Consultancy",
             href: "/services/sole-proprietorship",
             description: "Simplest way to start your business.",
             price: "₹0",
@@ -581,7 +581,7 @@ export const allServicesData = [
             icon: "UserCircle"
           },
           {
-            name: "Startup India Registration",
+            name: "Startup India Registration Consultancy",
             href: "/services/startup-india-registration",
             description: "Simplest way to start your business.",
             price: "₹0",
@@ -589,7 +589,7 @@ export const allServicesData = [
             icon: "UserCircle"
           },
           {
-            name: "Partnership Firm",
+            name: "Partnership Firm Consultancy",
             href: "/services/partnership-firm",
             description: "Simplest way to start your business.",
             price: "₹0",
@@ -597,7 +597,7 @@ export const allServicesData = [
             icon: "UserCircle"
           },
           {
-            name: "Nidhi Company",
+            name: "Nidhi Company Consultancy",
             href: "/services/nidhi-company",
             description: "Simplest way to start your business.",
             price: "₹0",
@@ -611,7 +611,7 @@ export const allServicesData = [
         icon: "FileText",
         services: [
           {
-            name: "FSSAI Registration",
+            name: "FSSAI Registration Consultancy",
             href: "/services/fssai-registration",
             description: "Food license registration under FSSAI.",
             price: "₹0",
@@ -625,7 +625,7 @@ export const allServicesData = [
         icon: "Shield",
         services: [
           {
-            name: "ISO Registration",
+            name: "ISO Registration Consultancy",
             href: "/services/iso-registration",
             description: "Get ISO certification for your business standards.",
             price: "₹0",
@@ -645,7 +645,7 @@ export const allServicesData = [
         icon: "Calculator",
         services: [
           {
-            name: "GST Registration",
+            name: "GST Registration Consultancy",
             href: "/services/gst-registration",
             description: "Apply for GST number for your business.",
             price: "₹0",
@@ -653,7 +653,7 @@ export const allServicesData = [
             icon: "ClipboardPlus"
           },
           {
-            name: "GST Filing",
+            name: "GST Filing Consultancy",
             href: "/services/gst-filing",
             description: "Monthly or quarterly GST returns filing.",
             price: "₹0/month",
@@ -661,7 +661,7 @@ export const allServicesData = [
             icon: "FileText"
           },
           {
-            name: "GST Cancellation and Revocation",
+            name: "GST Cancellation and Revocation Consultancy",
             href: "/services/gst-cancellation",
             description: "Cancel or revive your GST number.",
             price: "₹0",
@@ -675,7 +675,7 @@ export const allServicesData = [
         icon: "FileText",
         services: [
           {
-            name: "Income Tax Filing",
+            name: "Income Tax Filing Consultancy",
             href: "/services/itr-filing",
             description: "File your ITR for salaried or business income.",
             price: "₹0",
@@ -683,7 +683,7 @@ export const allServicesData = [
             icon: "FileSignature"
           },
           {
-            name: "Tax Planning",
+            name: "Tax Planning Consultancy",
             href: "/services/tax-planning",
             description: "Plan your taxes to reduce liability.",
             price: "₹0",

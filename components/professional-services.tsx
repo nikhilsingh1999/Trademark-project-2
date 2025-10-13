@@ -44,7 +44,7 @@ export default function ProfessionalServices() {
       <div className="mx-auto max-w-7xl">
         {/* Header */}
         <div className="mb-12 text-center lg:mb-16">
-          <h2 className="text-4xl md:text-5xl font-poppins font-bold text-deep-blue  mb-6 leading-tight">
+          <h2 className="text-3xl md:text-5xl font-poppins font-bold text-deep-blue  mb-6 leading-tight">
             100+ Verified CA, CS, and Legal Experts Ready to Streamline Your Business Operations.
           </h2>
         </div>

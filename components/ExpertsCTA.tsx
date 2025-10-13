@@ -10,7 +10,7 @@ export default function ExpertsCTA() {
  px-8 py-12 md:px-12 lg:px-16 lg:py-16">
           <div className="relative z-10 flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
             <div className="flex-1">
-              <h2 className="mb-4 text-3xl font-bold text-white md:text-4xl lg:text-4xl font-serif">
+              <h2 className="mb-4 text-3xl font-bold text-white md:text-4xl lg:text-4xl font-urbanist">
                 Have Questions ? Talk to Our Experts!
               </h2>
               <p className="text-lg text-gray-200 md:text-xl lg:max-w-3xl">

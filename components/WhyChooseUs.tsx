@@ -11,7 +11,7 @@ export default function TrademarkFilingSection() {
         {/* Header */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 gap-6">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight">
-            Why Choose Trademark Filing?
+            Why Choose Legal Dhara ?
           </h2>
           <Button className="bg-brand-orange hover:bg-orange-600 text-gray-800 px-6 py-3 rounded-lg font-semibold w-full sm:w-auto">
             Get Started

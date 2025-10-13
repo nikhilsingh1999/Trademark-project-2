@@ -40,7 +40,7 @@ const ServicesSection = () => {
     {
       category: "ip",
       icon: <Scale className="h-8 w-8 text-white" />,
-      title: "Trademark Registration",
+      title: "Trademark Registration Consultancy",
       description: "Protect your brand identity with comprehensive trademark registration and monitoring services.",
       price: "₹0",
       features: ["Free Trademark Search", "Expert Consultation", "Government Filing", "Certificate Delivery"],
@@ -50,7 +50,7 @@ const ServicesSection = () => {
     {
       category: "ip",
       icon: <Award className="h-8 w-8 text-white" />,
-      title: "Trademark Renewal",
+      title: "Trademark Renewal Consultancy",
       description: "Renew your existing trademarks to maintain continuous protection and avoid expiration.",
       price: "₹0",
       features: ["Renewal Filing", "Status Tracking", "Expert Support", "Timely Reminders"],
@@ -60,7 +60,7 @@ const ServicesSection = () => {
     {
       category: "ip",
       icon: <Globe className="h-8 w-8 text-white" />,
-      title: "International Trademark",
+      title: "International Trademark Consultancy",
       description: "Expand your brand protection globally with Madrid Protocol and direct country filings.",
       price: "₹0",
       features: ["Madrid Protocol", "Multi-country Filing", "Global Protection", "Expert Guidance"],
@@ -70,7 +70,7 @@ const ServicesSection = () => {
     {
       category: "ip",
       icon: <BookOpen className="h-8 w-8 text-white" />,
-      title: "Copyright Registration",
+      title: "Copyright Registration Consultancy",
       description: "Protect your creative works, software, and content with comprehensive copyright registration.",
       price: "₹0",
       features: ["Creative Works", "Software Protection", "Content Rights", "Legal Documentation"],
@@ -80,7 +80,7 @@ const ServicesSection = () => {
 
     // Taxation Services
     {
-      category: "taxation",
+      category: "taxation Consultancy",
       icon: <FileText className="h-8 w-8 text-white" />,
       title: "GST Registration",
       description: "Complete GST registration and compliance services for businesses across India.",
@@ -92,7 +92,7 @@ const ServicesSection = () => {
     {
       category: "taxation",
       icon: <Calculator className="h-8 w-8 text-white" />,
-      title: "GST Filing",
+      title: "GST Filing Consultancy",
       description: "Monthly and quarterly GST return filing with accuracy and timely submission.",
       price: "₹0",
       features: ["Monthly Returns", "Quarterly Filing", "Error-free Process", "Compliance Check"],
@@ -102,7 +102,7 @@ const ServicesSection = () => {
     {
       category: "taxation",
       icon: <CreditCard className="h-8 w-8 text-white" />,
-      title: "Income Tax Filing",
+      title: "Income Tax Filing Consultancy",
       description: "Professional ITR filing services with maximum refunds and complete tax planning.",
       price: "₹0",
       features: ["ITR Filing", "Tax Planning", "Refund Processing", "Year-round Support"],
@@ -114,7 +114,7 @@ const ServicesSection = () => {
     {
       category: "registration",
       icon: <Building className="h-8 w-8 text-white" />,
-      title: "Company Registration",
+      title: "Company Registration Consultancy",
       description: "Register your Private Limited Company, LLP, or other business entities with complete compliance.",
       price: "₹0",
       features: ["DIN & DSC", "Name Approval", "MOA & AOA", "Certificate of Incorporation"],
@@ -124,7 +124,7 @@ const ServicesSection = () => {
     {
       category: "registration",
       icon: <Factory className="h-8 w-8 text-white" />,
-      title: "MSME Registration",
+      title: "MSME Registration Consultancy",
       description: "Register your business as MSME to avail government benefits and subsidies.",
       price: "₹0",
       features: ["Udyam Registration", "Government Benefits", "Subsidy Access", "Expert Support"],
@@ -134,7 +134,7 @@ const ServicesSection = () => {
     {
       category: "registration",
       icon: <Award className="h-8 w-8 text-white" />,
-      title: "ISO Certification",
+      title: "ISO Certification Consultancy",
       description: "Get ISO certification for quality management and international business credibility.",
       price: "₹0",
       features: ["ISO 9001", "Quality Management", "International Recognition", "Audit Support"],
@@ -207,7 +207,7 @@ const ServicesSection = () => {
           <div className="relative z-10 text-center">
             <div className="flex items-center justify-center gap-3 mb-4">
               <Zap className="h-8 w-8 text-[#FFC24F] animate-pulse" />
-              <h3 className="text-3xl font-serif font-bold text-white">₹0 Service Charges on All Services</h3>
+              <h3 className="text-3xl font-urbanist font-bold text-white">₹0 Service Charges on All Services</h3>
               <Zap className="h-8 w-8 text-[#FFC24F] animate-pulse" />
             </div>
             <p className="text-[#FFC24F]/90 text-lg">

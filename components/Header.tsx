@@ -4,6 +4,7 @@ import { useState } from "react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
+import Image from "next/image"
 import {
   Menu,
   ChevronDown,
@@ -23,6 +24,12 @@ import {
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false)
+  // const [showNumber, setShowNumber] = useState(false);
+  // const phoneNumber = "+919876543210"; // your phone number
+
+  // const handleClick = () => {
+  //   window.location.href = `tel:${phoneNumber}`;
+  // };
 
   // Navigation structure with multi-level menus
   const navigationData = {
@@ -32,36 +39,36 @@ const Header = () => {
         Trademark: {
           icon: <Scale className="h-4 w-4 mr-2" />,
           services: [
-            { name: "Trademark Registration", href: "/services/trademark-registration" },
+            { name: "Trademark Registration Consultancy", href: "/services/trademark-registration" },
             { name: "Trademark Search", href: "/services/trademark-search" },
-            { name: "Respond to TM Objection", href: "/services/tm-objection" },
+            { name: "Respond to TM Objection Consultancy", href: "/services/tm-objection" },
             // { name: "Trademark Watch", href: "/services/trademark-watch" },
-            { name: "Trademark Renewal", href: "/services/trademark-renewal" },
-            { name: "Trademark Assignment", href: "/services/trademark-assignment" },
-            { name: "International Trademark", href: "/services/international-trademark" },
+            { name: "Trademark Renewal Consultancy", href: "/services/trademark-renewal" },
+            { name: "Trademark Assignment Consultancy", href: "/services/trademark-assignment" },
+            { name: "International Trademark Consultancy", href: "/services/international-trademark" },
             { name: "Trademark Class Finder", href: "/services/trademark-class-finder" },
           ],
         },
         Copyright: {
           icon: <Copyright className="h-4 w-4 mr-2" />,
           services: [
-            { name: "Copyright Registration", href: "/services/copyright-registration" },
-            { name: "Copyright Music", href: "/services/copyright-music" },
+            { name: "Copyright Registration Consultancy", href: "/services/copyright-registration" },
+            { name: "Copyright Music Consultancy", href: "/services/copyright-music" },
           ],
         },
         Patent: {
           icon: <Lightbulb className="h-4 w-4 mr-2" />,
           services: [
-            { name: "Indian Patent Search", href: "/services/indian-patent-search" },
-            { name: "Provisional Patent Application", href: "/services/provisional-patent" },
-            { name: "Patent Registration", href: "/services/patent-registration" },
+            { name: "Indian Patent Search Consultancy", href: "/services/indian-patent-search" },
+            { name: "Provisional Patent Application Consultancy", href: "/services/provisional-patent" },
+            { name: "Patent Registration Consultancy", href: "/services/patent-registration" },
           ],
         },
         Design: {
           icon: <Palette className="h-4 w-4 mr-2" />,
           services: [
-            { name: "Logo Design", href: "/services/logo-design" },
-            { name: "Design Registration", href: "/services/design-registration" },
+            { name: "Logo Design Consultancy", href: "/services/logo-design" },
+            { name: "Design Registration Consultancy", href: "/services/design-registration" },
           ],
         },
       },
@@ -72,22 +79,22 @@ const Header = () => {
         "Company Registration": {
           icon: <Building className="h-4 w-4 mr-2" />,
           services: [
-            { name: "Private Limited Company", href: "/services/pvt-ltd" },
-            { name: "Limited Liability Partnership", href: "/services/llp" },
-            { name: "One Person Company", href: "/services/opc" },
-            { name: "Sole Proprietorship", href: "/services/sole-proprietorship" },
-            { name: "Partnerrship Firm", href: "/services/partnership-firm" },
-            { name: "Startup India Registration", href: "/services/startup-india-registration" },
-            { name: "Nidhi Company", href: "/services/nidhi-company" },
+            { name: "Private Limited Company Consultancy", href: "/services/pvt-ltd" },
+            { name: "Limited Liability Partnership Consultancy", href: "/services/llp" },
+            { name: "One Person Company Consultancy", href: "/services/opc" },
+            { name: "Sole Proprietorship Consultancy", href: "/services/sole-proprietorship" },
+            { name: "Partnerrship Firm Consultancy", href: "/services/partnership-firm" },
+            { name: "Startup India Registration Consultancy", href: "/services/startup-india-registration" },
+            { name: "Nidhi Company Consultancy", href: "/services/nidhi-company" },
           ],
         },
         FSSAI: {
           icon: <FileText className="h-4 w-4 mr-2" />,
-          services: [{ name: "FSSAI Registration", href: "/services/fssai-registration" }],
+          services: [{ name: "FSSAI Registration Consultancy", href: "/services/fssai-registration" }],
         },
         ISO: {
           icon: <Shield className="h-4 w-4 mr-2" />,
-          services: [{ name: "ISO Registration", href: "/services/iso-registration" }],
+          services: [{ name: "ISO Registration Consultancy", href: "/services/iso-registration" }],
         },
       },
     },
@@ -97,16 +104,16 @@ const Header = () => {
         GST: {
           icon: <Calculator className="h-4 w-4 mr-2" />,
           services: [
-            { name: "GST Registration", href: "/services/gst-registration" },
-            { name: "GST Filing", href: "/services/gst-filing" },
-            { name: "GST Cancellation and Revocation", href: "/services/gst-cancellation" },
+            { name: "GST Registration Consultancy", href: "/services/gst-registration" },
+            { name: "GST Filing Consultancy", href: "/services/gst-filing" },
+            { name: "GST Cancellation and Revocation Consultancy", href: "/services/gst-cancellation" },
           ],
         },
         ITR: {
           icon: <FileText className="h-4 w-4 mr-2" />,
           services: [
-            { name: "Income Tax Filing", href: "/services/itr-filing" },
-            { name: "Tax Planning", href: "/services/tax-planning" },
+            { name: "Income Tax Filing Consultancy", href: "/services/itr-filing" },
+            { name: "Tax Planning Consultancy", href: "/services/tax-planning" },
           ],
         },
       },
@@ -119,22 +126,35 @@ const Header = () => {
       style={{ boxShadow: "0 4px 10px rgba(0, 0, 0, 0.8)" }}
     >
       {/* Main navigation */}
-      <nav className="mx-auto px-4 py-3 lg:py-4 lg:px-28">
+      <nav className="mx-auto px-4 py-3 lg:py-4 lg:px-24">
         <div className="flex justify-between items-center">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
-            <Scale className="h-6 w-6 lg:h-8 lg:w-8 text-brand-orange" />
-            <span className="text-lg lg:text-xl font-bold text-white">Legal Dhara</span>
-          </Link>
+      
+        <Image
+          src="/assets/LD2.jpg"
+          alt="LOGO"
+          width={40}
+          height={40}
+          className="object-contain rounded-md"
+          priority
+        />
+      
+      <span className="text-lg lg:text-xl font-bold text-white">
+        Legal <span className="text-brand-orange">Dhara</span>
+      </span>
+    </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center space-x-6 xl:space-x-8">
             {Object.entries(navigationData).map(([mainItem, mainData]) => (
               <div key={mainItem} className="relative group">
-                <div className="flex items-center text-white hover:text-brand-orange transition-colors cursor-pointer">
-                  {mainData.icon}
-                  {mainItem} <ChevronDown className="ml-1 h-4 w-4" />
-                </div>
+              <div className="flex items-center gap-x-2 text-white hover:text-brand-orange transition-colors cursor-pointer whitespace-nowrap">
+  <span className="flex-shrink-0">{mainData.icon}</span>
+  <span className="truncate">{mainItem}</span>
+  <ChevronDown className="ml-1 h-4 w-4 flex-shrink-0" />
+</div>
+
 
                 {/* First Level Dropdown - Categories */}
                 <div className="absolute top-full left-0 mt-2 w-64 bg-white rounded-md shadow-lg border opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
@@ -176,12 +196,20 @@ const Header = () => {
               Pricing
             </Link>
 
-            <Button
-              variant="outline"
-              className="bg-brand-orange text-gray-800 hover:bg-brand-orange hover:text-white px-4 lg:px-6"
-            >
-              <Link href="/login">Login</Link>
-            </Button>
+            {/* <Button
+      className="bg-brand-orange hover:bg-orange-600 w-full relative overflow-hidden transition-all duration-300"
+      onClick={handleClick}
+      onMouseEnter={() => setShowNumber(true)}
+      onMouseLeave={() => setShowNumber(false)}
+    >
+      <span className="transition-all duration-300 ease-in-out">
+        {showNumber ? phoneNumber : "Talk to Expert"}
+      </span>
+    </Button> */}
+
+     <Button className="bg-brand-orange hover:bg-orange-600 w-full">
+                   <Link href="/login"> Login </Link>
+                </Button>
           </div>
 
           {/* Mobile Navigation */}
@@ -236,7 +264,7 @@ const Header = () => {
                 </Link>
 
                 <Button className="bg-brand-orange hover:bg-orange-600 w-full">
-                  <Link href="/login">Login</Link>
+                   <Link href="/login"> Login </Link>
                 </Button>
               </div>
             </SheetContent>

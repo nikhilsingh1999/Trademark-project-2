@@ -92,7 +92,7 @@ export default function LoginPage() {
             <div className="flex justify-center mb-4">
               <Scale className="h-12 w-12 text-brand-orange" />
             </div>
-            <h1 className="text-2xl font-bold text-deep-blue">Trademark Filing</h1>
+            <h1 className="text-2xl font-bold text-deep-blue"></h1>
             <p className="text-gray-600 mt-2">Secure login with mobile OTP</p>
           </div>
 

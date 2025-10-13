@@ -212,13 +212,13 @@ export default function ContactPage() {
                           <SelectValue placeholder="Choose a service" />
                         </SelectTrigger>
                         <SelectContent>
-                          <SelectItem value="trademark">Trademark Registration</SelectItem>
-                          <SelectItem value="gst">GST Registration</SelectItem>
-                          <SelectItem value="company">Company Registration</SelectItem>
-                          <SelectItem value="ipr">IPR Services</SelectItem>
-                          <SelectItem value="tax">Tax Filing</SelectItem>
-                          <SelectItem value="compliance">Legal Compliance</SelectItem>
-                          <SelectItem value="other">Other</SelectItem>
+                          <SelectItem value="trademark">Trademark Registration Consultancy</SelectItem>
+                          <SelectItem value="gst">GST Registration Consultancy</SelectItem>
+                          <SelectItem value="company">Company Registration Consultancy</SelectItem>
+                          <SelectItem value="ipr">IPR Services Consultancy</SelectItem>
+                          <SelectItem value="tax">Tax Filing Consultancy</SelectItem>
+                          <SelectItem value="compliance">Legal Compliance Consultancy</SelectItem>
+                          <SelectItem value="other">Other Consultancy</SelectItem>
                         </SelectContent>
                       </Select>
                     </div>
@@ -363,7 +363,7 @@ export default function ContactPage() {
               <Button size="lg" className="bg-[#EAB308] hover:bg-[#d9a307] text-[#071B34] font-bold px-8 h-12 text-base shadow-lg hover:shadow-xl transition-all">
                 Book Free Consultation
               </Button>
-              <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-[#071B34] font-bold px-8 h-12 text-base transition-all">
+              <Button size="lg" variant="outline" className="border-2 border-white text-deep-blue hover:bg-white hover:text-[#071B34] font-bold px-8 h-12 text-base transition-all">
                 Call: +91 9424440004
               </Button>
             </div>

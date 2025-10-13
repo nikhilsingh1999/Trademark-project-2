@@ -26,7 +26,7 @@
 //       <div className=" mx-auto px-4  md:px-6 lg:px-8">
 //         {/* Centered Headings */}
 //         <div className="text-center mb-8 lg:mb-3 animate-fade-in">
-//           <h1 className="text-3xl md:text-3xl lg:text-4xl xl:text-5xl font-bold  font-serif text-white leading-tight mb-4 lg:whitespace-nowrap">
+//           <h1 className="text-3xl md:text-3xl lg:text-4xl xl:text-5xl font-bold  font-urbanist text-white leading-tight mb-4 lg:whitespace-nowrap">
 //             India's Best Value
 //             <span className="text-brand-orange"> ZERO Cost </span>
 //             <br className="lg:hidden" />
@@ -205,7 +205,7 @@
 "use client";
 
 import React from "react";
-import { Globe, Building2, ShieldCheck, Search } from "lucide-react";
+import { Globe, Building2, ShieldCheck} from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import SearchBar from "./SearchBar";
@@ -227,16 +227,16 @@ export default function LegalDharaHero() {
               <span className="font-bold">Legal </span>
               <span className="text-brand-orange font-bold"> Dhara </span> — Simplifying Legal Solutions for You.
             </p>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-sans font-bold text-gray-900 leading-snug">
+            <h1 className="text-xl sm:text-5xl md:text-6xl lg:text-6xl font-urbanist font-bold text-gray-900 leading-snug">
               All Legal Services <br />
               <span className="inline-block w-[16ch]">
-                Registration at <span className="font-sans text-brand-orange">₹0</span>
+                Consultation at <span className="font-urbanist text-brand-orange">₹0</span>
               </span>
             </h1>
           </div>
-          <p className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-800 font-serif leading-snug">
+          <p className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-800 font-urbanist leading-snug">
             India’s First Legal Platform with{" "}
-            <span className="text-brand-orange font-bold font-sans px-2 py-1 relative 
+            <span className="text-brand-orange font-bold font-urbanist px-2 py-1 relative 
               lg:inline-block hidden
               bg-deep-blue rounded-xl transform rotate-3 hover:rotate-0 
               shadow-lg animate-shake-blink">
@@ -313,7 +313,13 @@ export default function LegalDharaHero() {
    <div>
      <p className=" text-sm font-bold text-deep-blue sm:text-base">
     India’s First Legal Platform with{" "}
-    <span className="text-brand-orange font-bold">₹0 </span>Service Charge.
+    {/* <span className="text-brand-orange font-bold">₹0 </span>Service Charge. */}
+    <span className="text-brand-orange font-bold font-urbanist px-2 py-1 relative 
+              inline-block 
+              bg-deep-blue rounded-xl transform rotate-3 hover:rotate-0 
+              shadow-lg animate-shake-blink">
+              ₹0 Service Charge.
+            </span>
   </p>
   <p className="text-sm sm:text-base font-bold text-deep-blue">
     Get expert support from start to finish

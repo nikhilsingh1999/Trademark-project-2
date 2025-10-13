@@ -69,7 +69,7 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2019", event: "Founded Trademark Filing with a vision to simplify legal processes" },
+    { year: "2019", event: "Founded Legal Dhara with a vision to simplify legal processes" },
     { year: "2020", event: "Launched online platform and served our first 1,000 clients" },
     { year: "2021", event: "Expanded services to include GST and tax compliance" },
     { year: "2022", event: "Achieved ISO certification and crossed 5,000 clients milestone" },
