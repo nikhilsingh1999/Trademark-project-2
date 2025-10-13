@@ -162,7 +162,7 @@ export default function TrademarkRegistrationPage() {
                   <CardContent className="relative z-10 flex flex-col items-center text-center space-y-6 px-6 pb-8">
                     <div className="relative">
                       <Image
-                        src={`/placeholder.svg?height=120&width=180&query=${item.imageQuery}`}
+                        src={item.imageQuery}
                         alt={item.title}
                         width={180}
                         height={120}

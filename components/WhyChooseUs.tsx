@@ -5,6 +5,19 @@ import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
 export default function TrademarkFilingSection() {
+   const logos = [
+    "/ama.png",
+    "/google.png",
+    "/g_logo.png",
+    "/icons8-hp-48.png",
+    "/icons8-phone-pe-48.png",
+    "/ama.png",
+    "/google.png",
+    "/g_logo.png",
+    "/icons8-hp-48.png",
+    "/icons8-phone-pe-48.png",
+  ];
+
   return (
     <section className="bg-deep-blue text-white py-16 ">
       <div className=" px-4 sm:px-6 lg:px-24">
@@ -74,40 +87,42 @@ export default function TrademarkFilingSection() {
         </div>
 
         {/* Trusted Partners */}
-  <div className="bg-[linear-gradient(181.75deg,hsla(0,0%,44%,0.3)-57.28%,rgba(17,39,60,0.3)97.45%)] rounded-2xl sm:p-8 border-dark-blue border-t-2 border-r-2">
-  <h3 className="text-2xl sm:text-3xl font-bold text-center ">
-    Our Trusted Partners
-  </h3>
+    <div className="relative overflow-hidden bg-[linear-gradient(181.75deg,hsla(0,0%,44%,0.3)-57.28%,rgba(17,39,60,0.3)97.45%)] 
+                    rounded-2xl sm:p-8 p-4 border-dark-blue border-t-2 border-r-2">
+      <h3 className="text-2xl sm:text-3xl font-bold text-center text-white mb-6">
+        Our Trusted Partners
+      </h3>
 
-<div className="overflow-hidden py-2">
-  <div className="flex w-max animate-infinite-scroll">
-    {/* Duplicate your icons twice for seamless loop */}
-    {[...Array(2)].map((_, i) => (
-      <div key={i} className="flex gap-12">
-        <Image src="/ama.png" alt="VRPay" width={80} height={30}  />
-        <Image src="/google.png" alt="VRPay" width={70} height={30} className="w-12 sm:w-16" />
-        <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
-  
-        <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
-         <Image src="/ama.png" alt="VRPay" width={80} height={30} className="w-12 sm:w-16" />
-        <Image src="/google.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
-          <Image src="/ama.png" alt="VRPay" width={80} height={30} className="w-12 sm:w-16" />
-        <Image src="/google.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/g_logo.png" alt="VRPay" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-hp-48.png" alt="HP" width={60} height={30} className="w-12 sm:w-16" />
-        <Image src="/icons8-phone-pe-48.png" alt="PhonePe" width={60} height={30} className="w-12 sm:w-16" />
-        {/* Add the rest of your icons here */}
+      {/* left blurry gradient fade */}
+      <div className="absolute left-0 top-0 h-full w-24 bg-gradient-to-r from-[#071B34] to-transparent 
+                      backdrop-blur-sm z-10 pointer-events-none"></div>
+
+      {/* right blurry gradient fade */}
+      <div className="absolute right-0 top-0 h-full w-24 bg-gradient-to-l from-[#071B34] to-transparent 
+                      backdrop-blur-sm z-10 pointer-events-none"></div>
+
+      {/* marquee container */}
+      <div className="overflow-hidden">
+        <div className="flex w-max animate-scroll gap-12">
+          {[...logos, ...logos].map((logo, idx) => (
+            <div
+              key={idx}
+              className="flex items-center justify-center min-w-[120px] h-[80px] 
+                        rounded-xl shadow-md hover:shadow-2xl transform hover:scale-110 
+                        transition-all duration-300"
+            >
+              <Image
+                src={logo}
+                alt={`Partner ${idx}`}
+                width={90}
+                height={60}
+                className="object-contain p-2"
+              />
+            </div>
+          ))}
+        </div>
       </div>
-    ))}
-  </div>
-</div>
-
-</div>
+    </div>
 
       </div>
     </section>

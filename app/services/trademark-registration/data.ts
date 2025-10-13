@@ -514,22 +514,22 @@ export const trademarkRegistrationService: Service = {
     commonlyFiledTrademarks: [
       {
         title: "Brand Name",
-        imageQuery: "Nike brand name logo",
+        imageQuery: "/assets/new-nike.svg",
         description: "Business name for your brand identity and recognition",
       },
       {
         title: "Brand name + Logo",
-        imageQuery: "Nike brand name and logo combined",
+        imageQuery: "/assets/brandNike.svg",
         description: "Complete brand identity with name and graphic representation",
       },
       {
         title: "Logo",
-        imageQuery: "Nike swoosh logo design",
+        imageQuery: "/assets/nikeTick.svg",
         description: "Distinctive graphic representation of your brand",
       },
       {
         title: "Slogan",
-        imageQuery: "Just do it Nike slogan",
+        imageQuery: "/assets/doit.svg",
         description: "Memorable tagline that represents your brand values",
       },
     ],

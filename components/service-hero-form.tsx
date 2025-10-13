@@ -1,5 +1,5 @@
 "use client"
-import { Sparkles, ShieldCheck, ArrowRight, Play, CheckCircle, Check } from "lucide-react"
+import { BadgeCheck, Sparkles ,ShieldCheck, ArrowRight, Play, CheckCircle, Check, Timer } from "lucide-react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -53,7 +53,7 @@ export default function ServiceHeroForm({ service }: ServiceHeroFormProps) {
           <div className="space-y-8 text-white">
             <div className="space-y-4">
               <div className="inline-flex items-center px-4 py-2 bg-white/20 rounded-full text-sm font-semibold backdrop-blur-sm">
-                <Sparkles className="w-4 h-4 mr-2 text-brand-orange" />
+                <BadgeCheck className="w-4 h-4 mr-2 text-brand-orange" />
                 #1 {service.name} Service
               </div>
               <h1 className="text-5xl lg:text-5xl font-bold leading-tight">
@@ -135,10 +135,10 @@ export default function ServiceHeroForm({ service }: ServiceHeroFormProps) {
             {/* Floating Sale Badge */}
             <div className="absolute -top-4 -right-4 z-20 bg-gradient-to-r from-brand-orange to-yellow-500 text-deep-blue font-bold text-sm px-6 py-3 rounded-2xl shadow-2xl animate-bounce">
               <div className="flex items-center gap-2">
-                <Sparkles className="h-4 w-4" />
+                <Timer className="h-4 w-4" />
                 LIMITED TIME
               </div>
-              <div className="text-center font-extrabold">No Service Charges</div>
+              <div className="text-center font-extrabold">Free Consultancy Charges</div>
             </div>
             <Card className="relative bg-white/95 dark:bg-gray-900/95 backdrop-blur-xl border-0 shadow-2xl rounded-3xl overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-br from-light-orange to-rang dark:from-gray-800 dark:to-deep-blue opacity-50"></div>
