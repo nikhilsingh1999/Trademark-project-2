@@ -79,7 +79,7 @@ const comparisonData = [
     ourWay: {
       icon: <IndianRupee className="w-6 h-6" />,
       title: "Zero Service Charges",
-      description: "Pay only government fees",
+      description: "Pay only consultancy fees",
       color: "text-green-600",
       bgColor: "bg-green-50",
     },
