@@ -207,11 +207,11 @@ const ServicesSection = () => {
           <div className="relative z-10 text-center">
             <div className="flex items-center justify-center gap-3 mb-4">
               <Zap className="h-8 w-8 text-[#FFC24F] animate-pulse" />
-              <h3 className="text-3xl font-urbanist font-bold text-white">₹0 Service Charges on All Services</h3>
+              <h3 className="text-3xl font-urbanist font-bold text-white">₹0 Consultancy Charges on All Services</h3>
               <Zap className="h-8 w-8 text-[#FFC24F] animate-pulse" />
             </div>
             <p className="text-[#FFC24F]/90 text-lg">
-              Pay only government fees • No hidden charges • Expert consultation included
+              Pay only Consultancy fees • No hidden charges • Expert consultation included
             </p>
           </div>
         </div>
